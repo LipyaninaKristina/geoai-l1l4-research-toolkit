@@ -1,0 +1,20 @@
+﻿model,method,gpu,generation_calls
+Qwen/Qwen2.5-3B-Instruct,B2,NVIDIA A100-SXM4-40GB,270
+Qwen/Qwen2.5-3B-Instruct,B3,NVIDIA A100-SXM4-40GB,360
+Qwen/Qwen2.5-3B-Instruct,B4,NVIDIA A100-SXM4-40GB,276
+Qwen/Qwen2.5-3B-Instruct,L1234,NVIDIA A100-SXM4-40GB,302
+Qwen/Qwen2.5-3B-Instruct,initial,Tesla T4,360
+Qwen/Qwen2.5-7B-Instruct,B2,NVIDIA A100-SXM4-40GB,6
+Qwen/Qwen2.5-7B-Instruct,B3,NVIDIA A100-SXM4-40GB,360
+Qwen/Qwen2.5-7B-Instruct,B4,NVIDIA A100-SXM4-40GB,101
+Qwen/Qwen2.5-7B-Instruct,L1234,NVIDIA A100-SXM4-40GB,105
+Qwen/Qwen2.5-7B-Instruct,initial,Tesla T4,360
+mistralai/Mistral-7B-Instruct-v0.3,B2,NVIDIA A100-SXM4-40GB,30
+mistralai/Mistral-7B-Instruct-v0.3,B2,Tesla T4,138
+mistralai/Mistral-7B-Instruct-v0.3,B3,NVIDIA A100-SXM4-40GB,54
+mistralai/Mistral-7B-Instruct-v0.3,B3,Tesla T4,306
+mistralai/Mistral-7B-Instruct-v0.3,B4,NVIDIA A100-SXM4-40GB,30
+mistralai/Mistral-7B-Instruct-v0.3,B4,Tesla T4,160
+mistralai/Mistral-7B-Instruct-v0.3,L1234,NVIDIA A100-SXM4-40GB,30
+mistralai/Mistral-7B-Instruct-v0.3,L1234,Tesla T4,160
+mistralai/Mistral-7B-Instruct-v0.3,initial,NVIDIA A100-SXM4-40GB,360

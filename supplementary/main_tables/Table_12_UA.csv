@@ -1,0 +1,11 @@
+﻿Характеристика,Гельсінкі,Тернопіль
+"AOI (пд., зх., пн., сх.; WGS 84)","60,175; 24,950; 60,196; 24,991","49,543; 25,576; 49,562; 25,612"
+Метрична CRS,EPSG:3879,EPSG:32635
+Будівлі: джерело,"City of Helsinki, WFS Rakennukset_alue","OpenStreetMap, building ways"
+Зупинки: джерело,"HSL GTFS, stops.txt","OpenStreetMap, bus_stop / platform"
+Дорожній граф,OpenStreetMap / Overpass,OpenStreetMap / Overpass
+"Будівлі, n",1 359,4 272
+"Зупинки, n",114,75
+"Вузли графа, n",19 906,11 652
+"Ребра графа, n",23 026,13 516
+Версія набору,c0cea20e9375905de705,06030ca18cdbf4357bc6

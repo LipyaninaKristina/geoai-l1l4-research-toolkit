@@ -1,0 +1,70 @@
+﻿dimension,code,definition
+Research direction,D1,GIS agent architectures
+Research direction,D2,Geospatial code and API generation
+Research direction,D3,"Spatial queries, reasoning and semantic access"
+Research direction,D4,Geospatial result verification
+Research direction,D5,Benchmarks and evaluation methods
+Research direction,D6,"Trustworthiness, safety and reproducibility"
+Evidence level,L1,"Code, API, ontology and data-schema validity"
+Evidence level,L2,Instrumental invocation and workflow execution
+Evidence level,L3,"Assessment of geospatial answer, semantic result or spatial product against a specified criterion"
+Evidence level,L4,"Trustworthiness: robustness, safety, provenance, auditability and reproducibility"
+Main GIS operation,O1,Data acquisition and integration
+Main GIS operation,O2,"Spatial database, GeoSPARQL and Overpass queries"
+Main GIS operation,O3,GIS code and APIs
+Main GIS operation,O4,"Raster processing, GEE and remote sensing"
+Main GIS operation,O5,Vector and geometry analysis
+Main GIS operation,O6,Map creation and cartography
+Main GIS operation,O7,Geocoding and geoparsing
+Main GIS operation,O8,Applied environmental and infrastructure tasks
+Main GIS operation,O9,Geospatial ontologies and knowledge graphs
+Main GIS operation,O10,GIS agent and service infrastructure
+Failure class,F0,No directly substantiated failure information
+Failure class,F1,Syntax and API errors
+Failure class,F2,Runtime failures
+Failure class,F3,Schema and ontology mismatches
+Failure class,F4,CRS and unit errors
+Failure class,F5,Topology and spatial-semantic errors
+Failure class,F6,Planning or user-intent interpretation errors
+Failure class,F7,Factually unsupported content
+Failure class,F8,Adversarial inputs or excessive agent permissions
+Failure class,F9,Instability or non-reproducibility
+Failure class,F10,Source geodata defects
+Verification mechanism,V0,No demonstrated verification mechanism established
+Verification mechanism,V1,Static code and schema checks
+Verification mechanism,V2,Execution in isolated environments
+Verification mechanism,V3,Critic and correction strategies
+Verification mechanism,V4,Deterministic GIS constraints
+Verification mechanism,V5,Benchmark result comparison
+Verification mechanism,V6,Expert assessment
+Verification mechanism,V7,External spatial or physical reference
+Verification mechanism,V8,Safety and provenance checks
+Primary reference,E0,No verified reference
+Primary reference,E1,"Code, string or API call match"
+Primary reference,E2,Execution or tool-call contract
+Primary reference,E3,Task answer or benchmark reference
+Primary reference,E4,"Deterministic GIS contract, geometry or graph rule"
+Primary reference,E5,External spatial or satellite reference (independence depends on provenance)
+Primary reference,E6,External physical observation (independence depends on provenance)
+Primary reference,E7,Expert or cartographic reference
+Primary reference,E8,"Safety, traceability or consistency experiment"
+Evidence status,M,Quantitative experimental measurement reported
+Evidence status,D,Mechanism described or implemented without a separately substantiated numerical measurement
+Evidence status,N,Evidence of this kind not established from available materials
+Lexical priority,A,GIS/geospatial title signal in combination with LLM title/abstract signal or agency title signal
+Lexical priority,B,"GIS/geospatial abstract signal with LLM title signal, or LLM abstract signal and agency/tool title signal"
+Lexical priority,C,Remaining records with lexical score ≥7
+Lexical priority,D,Remaining records with lexical score <7
+Lexical priority,U,Missing abstract
+Lexical priority,R,Review record; precedence over other classes
+Research question,RQ1,"Which agent architectures, autonomy levels and external geospatial tools are used in LLM-driven GIS?"
+Research question,RQ2,"Which failure classes arise in spatial reasoning, code generation and individual GIS operations?"
+Research question,RQ3,Which verification mechanisms and references assess intermediate and final results?
+Research question,RQ4,"How are benchmarks designed, which metrics are used, and how comparable are experimental results?"
+Research question,RQ5,"Which evidence supports claims about robustness, safety, reproducibility and operational suitability of GIS agents?"
+Agency class,A1,Agent system or agent-trajectory evaluation with spatial planning/dynamic routing and actual external geospatial tools or workflow execution
+Agency class,A2,"Agent-oriented component, verifier, bounded pipeline or isolated agent capability benchmark"
+Agency class,A3,"Supporting standalone GeoAI task/method, not a complete agent or explicitly agent-oriented component"
+Evidence boundary,L2,"Numerically measured actual geospatial tool/workflow execution; plan generation, static validity, inference latency and successful text generation alone do not qualify"
+Evidence boundary,L4,"Measured robustness, repeated-run stability, safety, error recovery or verification behavior; description of a mechanism or generic accuracy alone does not qualify"
+Evidence boundary,L3,Measured outcome against a documented criterion; reference type is recorded separately and benchmark accuracy does not establish end-to-end agent reliability

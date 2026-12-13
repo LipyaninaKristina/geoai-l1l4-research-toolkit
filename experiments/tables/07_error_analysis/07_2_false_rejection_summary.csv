@@ -1,0 +1,9 @@
+﻿family,model,unexpected_keys,codes,n
+aggregation,mistralai/Mistral-7B-Instruct-v0.3,radius_m,L1_ARGUMENT_SCHEMA,2
+dynamic,Qwen/Qwen2.5-7B-Instruct,avoid_edges,L1_ARGUMENT_SCHEMA,2
+dynamic,Qwen/Qwen2.5-7B-Instruct,closed_edge_ids,L1_ARGUMENT_SCHEMA,30
+dynamic,mistralai/Mistral-7B-Instruct-v0.3,avoid_edges,L1_ARGUMENT_SCHEMA,4
+dynamic,mistralai/Mistral-7B-Instruct-v0.3,closed_edge_ids,L1_ARGUMENT_SCHEMA,1
+dynamic,mistralai/Mistral-7B-Instruct-v0.3,closed_edges,L1_ARGUMENT_SCHEMA,8
+dynamic,mistralai/Mistral-7B-Instruct-v0.3,exclude_edges,L1_ARGUMENT_SCHEMA,1
+routing,mistralai/Mistral-7B-Instruct-v0.3,closed_edge_ids,L1_ARGUMENT_SCHEMA,3

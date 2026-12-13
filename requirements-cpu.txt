@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+matplotlib
+networkx
+jsonschema>=4.22,<5
+packaging

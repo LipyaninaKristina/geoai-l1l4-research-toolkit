@@ -1,0 +1,5 @@
+method,injected_cases,detected_defects,detection_rate,clean_cases,false_rejections,clean_false_rejection_rate,note
+B1,720,0,0.0,140,0,0.0,"injection detection, not natural model accuracy; B2 no repair in static screening"
+B2,720,0,0.0,140,0,0.0,"injection detection, not natural model accuracy; B2 no repair in static screening"
+B4,720,428,0.5944444444444444,140,0,0.0,"injection detection, not natural model accuracy; B2 no repair in static screening"
+L1234,720,708,0.9833333333333333,140,0,0.0,"injection detection, not natural model accuracy; B2 no repair in static screening"

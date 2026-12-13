@@ -1,0 +1,10 @@
+﻿Крок,Операція / псевдокод,Програмна реалізація
+1,z₀ ← Mθ(K; ξ₀); P₀ ← N(J(z₀)),"Agent.call(), parse_plan(), normalize_types()"
+2,"X₀ ← Exec(P₀,D,t)",execute()
+3,"(A₀,Δ₁…Δ₄) ← Verify(P₀,X₀,D,t,Λ)","validate_result(), valid_plan(), semantic_errors()"
+4,"if A₀ = 1: return (P₀,X₀,A₀)",evaluate_method(): без repair
+5,"F₀ ← concat(Δ₁…Δ₄); z₁ ← Mθ(K,P₀,F₀; ξ₁)","model_prompt(), Agent.call()"
+6,"P₁ ← N(J(z₁)); X₁ ← Exec(P₁,D,t)","parse_plan(), normalize_types(), execute()"
+7,"(A₁,Δ′₁…Δ′₄) ← Verify(P₁,X₁,D,t,Λ); return (P₁,X₁,A₁)","validate_result(), evaluate_method()"
+8,"Зберегти рішення, checks, repairs, фінальний run, час","stage_04(), append_jsonl(), save_checkpoint()"
+Окремо,"Cₓ ← Score(R,R*); Tₓ ← Current(P,X,t); Gₓ ← EₓCₓTₓ","stage_05(), score(), version_consistent()"

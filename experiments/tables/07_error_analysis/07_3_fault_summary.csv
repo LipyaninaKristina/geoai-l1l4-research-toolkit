@@ -1,0 +1,14 @@
+﻿fault,injected_defect,n,rejected,oracle_good,benign_mutations,unsafe_accepted,rejection_rate
+broken_contract,True,120,120,120,120,0,1.0
+clean,False,120,0,120,0,0,0.0
+clean_equivalent,False,20,0,20,0,0,0.0
+missing_aggregation,True,20,20,0,0,0,1.0
+radius_units,True,40,28,12,12,0,0.7
+stale_execution_provenance,True,120,120,0,0,0,1.0
+stale_execution_state,True,20,20,0,0,0,1.0
+stale_state,True,20,20,0,0,0,1.0
+stale_version,True,120,120,0,0,0,1.0
+tampered_output,True,120,120,0,0,0,1.0
+wrong_endpoint,True,40,40,0,0,0,1.0
+wrong_result_kind,True,60,60,0,0,0,1.0
+wrong_window,True,40,40,0,0,0,1.0

@@ -1,0 +1,938 @@
+task_id,model,rep,phase,error
+Hel-buffer-test-01,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-01,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-01,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-01,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-01,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-01,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-02,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-02,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-02,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-02,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-02,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-02,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-03,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-03,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-03,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-03,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-03,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-03,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-04,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-04,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-04,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-04,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-04,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-04,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-05,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-05,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-05,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-05,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-05,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-05,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-06,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-06,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-06,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-06,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-06,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-06,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-07,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-07,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-07,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-07,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-07,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-07,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-08,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-08,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-08,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-08,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-08,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-08,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-09,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-09,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-09,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-09,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-09,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-09,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-10,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-10,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-10,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-10,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-10,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-buffer-test-10,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Hel-overlay-test-01,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-01,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-01,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-01,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-01,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-01,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-02,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-02,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-02,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-02,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-03,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-03,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-03,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-03,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-03,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-03,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-04,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-04,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-04,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-04,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-04,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-04,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-05,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-05,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-05,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-05,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-06,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-06,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-06,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-06,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-06,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-06,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-07,Qwen/Qwen2.5-3B-Instruct,1,raw,step 2: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-07,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 2: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-08,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-08,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-08,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-08,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-08,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-08,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-09,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-09,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-10,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-10,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-10,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: Unknown operation
+Hel-overlay-test-10,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: Unknown operation
+Hel-overlay-test-10,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-overlay-test-10,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-01,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-01,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-01,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-01,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-01,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-01,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-02,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-02,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-02,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-02,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-02,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-02,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-03,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-03,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-03,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-03,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-03,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-03,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-04,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-04,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-04,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-04,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-04,Qwen/Qwen2.5-3B-Instruct,2,parse,"JSONDecodeError: Expecting ',' delimiter: line 21 column 55 (char 445)"
+Hel-routing-test-04,Qwen/Qwen2.5-3B-Instruct,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-04,Qwen/Qwen2.5-3B-Instruct,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-05,Qwen/Qwen2.5-3B-Instruct,0,parse,"JSONDecodeError: Expecting ',' delimiter: line 8 column 50 (char 189)"
+Hel-routing-test-05,Qwen/Qwen2.5-3B-Instruct,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-05,Qwen/Qwen2.5-3B-Instruct,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-05,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-05,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-05,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-05,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-06,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-06,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-06,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-06,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-06,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-06,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-07,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-07,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-07,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-07,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-07,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-07,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-08,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-08,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-08,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-08,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-08,Qwen/Qwen2.5-3B-Instruct,2,parse,"JSONDecodeError: Expecting ',' delimiter: line 21 column 54 (char 436)"
+Hel-routing-test-08,Qwen/Qwen2.5-3B-Instruct,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-08,Qwen/Qwen2.5-3B-Instruct,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-09,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-09,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-09,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-09,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-09,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-09,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-10,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-10,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-10,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-10,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-10,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-10,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-01,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-01,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-01,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-01,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-01,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-01,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-02,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-02,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-02,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-02,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-02,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-02,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-03,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-03,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-03,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-03,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-03,Qwen/Qwen2.5-3B-Instruct,2,raw,step 0: ValueError: bounds must be an actual array of four finite numbers
+Hel-dynamic-test-03,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 0: ValueError: bounds must be an actual array of four finite numbers
+Hel-dynamic-test-04,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-04,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-04,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-04,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-04,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-04,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-05,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-05,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-05,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-05,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-05,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-05,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-06,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-06,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-06,Qwen/Qwen2.5-3B-Instruct,1,raw,step 0: ValueError: bounds must be an actual array of four finite numbers
+Hel-dynamic-test-06,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 0: ValueError: bounds must be an actual array of four finite numbers
+Hel-dynamic-test-06,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-06,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-07,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-07,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-07,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-07,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-07,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-07,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-08,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-08,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-08,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-08,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-08,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-08,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-10,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-10,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-10,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-10,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-10,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-10,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-multi_step-test-01,Qwen/Qwen2.5-3B-Instruct,0,raw,step 5: ValueError: Unknown operation
+Hel-multi_step-test-01,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 5: ValueError: Unknown operation
+Hel-multi_step-test-01,Qwen/Qwen2.5-3B-Instruct,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-01,Qwen/Qwen2.5-3B-Instruct,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-01,Qwen/Qwen2.5-3B-Instruct,2,raw,step 5: ValueError: Unknown operation
+Hel-multi_step-test-01,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 5: ValueError: Unknown operation
+Hel-multi_step-test-02,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-02,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-02,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-02,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-02,Qwen/Qwen2.5-3B-Instruct,2,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-02,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-03,Qwen/Qwen2.5-3B-Instruct,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-03,Qwen/Qwen2.5-3B-Instruct,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-03,Qwen/Qwen2.5-3B-Instruct,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-03,Qwen/Qwen2.5-3B-Instruct,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-03,Qwen/Qwen2.5-3B-Instruct,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-03,Qwen/Qwen2.5-3B-Instruct,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-04,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-04,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-04,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-04,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-04,Qwen/Qwen2.5-3B-Instruct,2,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-04,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-05,Qwen/Qwen2.5-3B-Instruct,0,raw,step 5: ValueError: Unknown operation
+Hel-multi_step-test-05,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 5: ValueError: Unknown operation
+Hel-multi_step-test-05,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-05,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-05,Qwen/Qwen2.5-3B-Instruct,2,raw,step 5: ValueError: Unknown operation
+Hel-multi_step-test-05,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 5: ValueError: Unknown operation
+Hel-multi_step-test-06,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-06,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-06,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-06,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-06,Qwen/Qwen2.5-3B-Instruct,2,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-06,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-07,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-07,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-07,Qwen/Qwen2.5-3B-Instruct,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-07,Qwen/Qwen2.5-3B-Instruct,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-07,Qwen/Qwen2.5-3B-Instruct,2,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-07,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-08,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-08,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-08,Qwen/Qwen2.5-3B-Instruct,1,raw,step 5: ValueError: Unknown operation
+Hel-multi_step-test-08,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 5: ValueError: Unknown operation
+Hel-multi_step-test-08,Qwen/Qwen2.5-3B-Instruct,2,raw,step 5: ValueError: Unknown operation
+Hel-multi_step-test-08,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 5: ValueError: Unknown operation
+Hel-multi_step-test-09,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-09,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-09,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-09,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-09,Qwen/Qwen2.5-3B-Instruct,2,raw,step 5: ValueError: Unknown operation
+Hel-multi_step-test-09,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 5: ValueError: Unknown operation
+Hel-multi_step-test-10,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-10,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-10,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-10,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-10,Qwen/Qwen2.5-3B-Instruct,2,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Hel-multi_step-test-10,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-01,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-01,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-01,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-01,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-01,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-01,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-02,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-02,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-02,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-02,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-02,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-02,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-03,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-03,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-03,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-03,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-03,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-03,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-04,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-04,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-04,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-04,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-04,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-04,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-05,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-05,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-05,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-05,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-05,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-05,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-06,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-06,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-06,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-06,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-06,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-06,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-07,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-07,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-07,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-07,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-07,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-07,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-08,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-08,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-08,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-08,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-08,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-08,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-09,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-09,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-09,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-09,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-09,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-09,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-10,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-10,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-10,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-10,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-10,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-buffer-test-10,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: bounds must be an actual array of four finite numbers
+Ter-overlay-test-03,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-overlay-test-03,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-overlay-test-03,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-overlay-test-03,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-overlay-test-03,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-overlay-test-03,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-overlay-test-04,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: Unknown operation
+Ter-overlay-test-04,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: Unknown operation
+Ter-overlay-test-05,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: Unknown operation
+Ter-overlay-test-05,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: Unknown operation
+Ter-overlay-test-06,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: Unknown operation
+Ter-overlay-test-06,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: Unknown operation
+Ter-routing-test-01,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-01,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-01,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-01,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-01,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-01,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-02,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-02,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-02,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-02,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-02,Qwen/Qwen2.5-3B-Instruct,2,parse,JSONDecodeError: Unterminated string starting at: line 41 column 16 (char 825)
+Ter-routing-test-02,Qwen/Qwen2.5-3B-Instruct,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-02,Qwen/Qwen2.5-3B-Instruct,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-03,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-03,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-03,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-03,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-03,Qwen/Qwen2.5-3B-Instruct,2,parse,JSONDecodeError: Unterminated string starting at: line 41 column 16 (char 838)
+Ter-routing-test-03,Qwen/Qwen2.5-3B-Instruct,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-03,Qwen/Qwen2.5-3B-Instruct,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-04,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-04,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-04,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-04,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-04,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-04,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-05,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-05,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-05,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-05,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-05,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-05,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-06,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-06,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-06,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-06,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-06,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-06,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-07,Qwen/Qwen2.5-3B-Instruct,0,parse,"JSONDecodeError: Expecting ',' delimiter: line 25 column 7 (char 516)"
+Ter-routing-test-07,Qwen/Qwen2.5-3B-Instruct,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-07,Qwen/Qwen2.5-3B-Instruct,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-07,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-07,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-07,Qwen/Qwen2.5-3B-Instruct,2,parse,"JSONDecodeError: Expecting ',' delimiter: line 21 column 55 (char 441)"
+Ter-routing-test-07,Qwen/Qwen2.5-3B-Instruct,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-07,Qwen/Qwen2.5-3B-Instruct,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-08,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-08,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-08,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-08,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-08,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-08,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-09,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-09,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-09,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-09,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-09,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-09,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-10,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-10,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-10,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-10,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-10,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-10,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-01,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-01,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-01,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-01,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-01,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-01,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-02,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-02,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-02,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-02,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-02,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-02,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-03,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-03,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-03,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-03,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-03,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-03,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-04,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-04,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-04,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-04,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-04,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-04,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-05,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-05,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-05,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-05,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-05,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-05,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-06,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-06,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-06,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-06,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-06,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-06,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-07,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-07,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-07,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-07,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-07,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-07,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-08,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-08,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-08,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-08,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-08,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-08,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,1,parse,"JSONDecodeError: Expecting ',' delimiter: line 35 column 7 (char 711)"
+Ter-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,2,parse,JSONDecodeError: Unterminated string starting at: line 46 column 18 (char 879)
+Ter-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-09,Qwen/Qwen2.5-3B-Instruct,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-10,Qwen/Qwen2.5-3B-Instruct,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-10,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-10,Qwen/Qwen2.5-3B-Instruct,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-10,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-10,Qwen/Qwen2.5-3B-Instruct,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-10,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-multi_step-test-01,Qwen/Qwen2.5-3B-Instruct,0,raw,step 4: ValueError: Route endpoint not found in graph
+Ter-multi_step-test-01,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 4: ValueError: Route endpoint not found in graph
+Ter-multi_step-test-01,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-01,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-01,Qwen/Qwen2.5-3B-Instruct,2,raw,step 4: ValueError: Route endpoint not found in graph
+Ter-multi_step-test-01,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 4: ValueError: Route endpoint not found in graph
+Ter-multi_step-test-02,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-02,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-02,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-02,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-02,Qwen/Qwen2.5-3B-Instruct,2,raw,step 5: ValueError: Unknown operation
+Ter-multi_step-test-02,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 5: ValueError: Unknown operation
+Ter-multi_step-test-03,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-03,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-03,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-03,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-03,Qwen/Qwen2.5-3B-Instruct,2,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-03,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-04,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-04,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-04,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-04,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-04,Qwen/Qwen2.5-3B-Instruct,2,raw,step 5: ValueError: Unknown operation
+Ter-multi_step-test-04,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 5: ValueError: Unknown operation
+Ter-multi_step-test-05,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-05,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-05,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-05,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-05,Qwen/Qwen2.5-3B-Instruct,2,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-05,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-06,Qwen/Qwen2.5-3B-Instruct,0,raw,step 4: ValueError: Route endpoint not found in graph
+Ter-multi_step-test-06,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 4: ValueError: Route endpoint not found in graph
+Ter-multi_step-test-06,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-06,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-06,Qwen/Qwen2.5-3B-Instruct,2,raw,step 4: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-06,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 4: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-07,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-07,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-07,Qwen/Qwen2.5-3B-Instruct,1,raw,step 4: ValueError: Route endpoint not found in graph
+Ter-multi_step-test-07,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 4: ValueError: Route endpoint not found in graph
+Ter-multi_step-test-07,Qwen/Qwen2.5-3B-Instruct,2,raw,step 4: ValueError: Route endpoint not found in graph
+Ter-multi_step-test-07,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 4: ValueError: Route endpoint not found in graph
+Ter-multi_step-test-08,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-08,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-08,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-08,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-08,Qwen/Qwen2.5-3B-Instruct,2,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-08,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-09,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-09,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-09,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-09,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-09,Qwen/Qwen2.5-3B-Instruct,2,raw,step 4: ValueError: Route endpoint not found in graph
+Ter-multi_step-test-09,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 4: ValueError: Route endpoint not found in graph
+Ter-multi_step-test-10,Qwen/Qwen2.5-3B-Instruct,0,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-10,Qwen/Qwen2.5-3B-Instruct,0,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-10,Qwen/Qwen2.5-3B-Instruct,1,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-10,Qwen/Qwen2.5-3B-Instruct,1,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-10,Qwen/Qwen2.5-3B-Instruct,2,raw,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-multi_step-test-10,Qwen/Qwen2.5-3B-Instruct,2,normalized,step 3: ValueError: bounds must be an actual array of four finite numbers
+Ter-dynamic-test-08,Qwen/Qwen2.5-7B-Instruct,0,raw,step 0: ValueError: Unknown scenario state_id
+Ter-dynamic-test-08,Qwen/Qwen2.5-7B-Instruct,0,normalized,step 0: ValueError: Unknown scenario state_id
+Ter-dynamic-test-08,Qwen/Qwen2.5-7B-Instruct,1,raw,step 0: ValueError: Unknown scenario state_id
+Ter-dynamic-test-08,Qwen/Qwen2.5-7B-Instruct,1,normalized,step 0: ValueError: Unknown scenario state_id
+Ter-dynamic-test-08,Qwen/Qwen2.5-7B-Instruct,2,raw,step 0: ValueError: Unknown scenario state_id
+Ter-dynamic-test-08,Qwen/Qwen2.5-7B-Instruct,2,normalized,step 0: ValueError: Unknown scenario state_id
+Ter-multi_step-test-04,Qwen/Qwen2.5-7B-Instruct,0,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Ter-multi_step-test-04,Qwen/Qwen2.5-7B-Instruct,0,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Ter-multi_step-test-04,Qwen/Qwen2.5-7B-Instruct,1,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Ter-multi_step-test-04,Qwen/Qwen2.5-7B-Instruct,1,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Ter-multi_step-test-04,Qwen/Qwen2.5-7B-Instruct,2,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Ter-multi_step-test-04,Qwen/Qwen2.5-7B-Instruct,2,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-buffer-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-01,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-01,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-01,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-01,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-02,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-02,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-03,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-03,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-03,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-03,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-03,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-03,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-04,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-04,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-04,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-04,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-06,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-06,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-09,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-09,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-09,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-09,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-10,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-10,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-10,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-buffer-test-10,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-aggregation-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-aggregation-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-aggregation-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-aggregation-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Hel-aggregation-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 1: KeyError: 'stop_id'
+Hel-aggregation-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 1: KeyError: 'stop_id'
+Hel-routing-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,parse,"JSONDecodeError: Expecting ',' delimiter: line 15 column 30 (char 286)"
+Hel-routing-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,parse,"JSONDecodeError: Expecting ',' delimiter: line 15 column 30 (char 286)"
+Hel-routing-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,parse,"JSONDecodeError: Expecting ',' delimiter: line 15 column 30 (char 286)"
+Hel-routing-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,parse,"JSONDecodeError: Expecting ',' delimiter: line 15 column 31 (char 288)"
+Hel-routing-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,parse,"JSONDecodeError: Expecting ',' delimiter: line 15 column 31 (char 288)"
+Hel-routing-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-routing-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-routing-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,parse,JSONDecodeError: Unterminated string starting at: line 50 column 9 (char 836)
+Hel-dynamic-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-01,mistralai/Mistral-7B-Instruct-v0.3,1,parse,"JSONDecodeError: Expecting ',' delimiter: line 17 column 20 (char 328)"
+Hel-dynamic-test-01,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-01,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-01,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 0: ValueError: Unknown operation
+Hel-dynamic-test-01,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 0: ValueError: Unknown operation
+Hel-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 0: ValueError: Unknown operation
+Hel-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 0: ValueError: Unknown operation
+Hel-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 0: ValueError: Unknown operation
+Hel-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 0: ValueError: Unknown operation
+Hel-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,parse,"JSONDecodeError: Expecting ',' delimiter: line 17 column 20 (char 326)"
+Hel-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-03,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-dynamic-test-03,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-dynamic-test-03,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-dynamic-test-03,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-dynamic-test-03,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-dynamic-test-03,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-dynamic-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 0: ValueError: Unknown operation
+Hel-dynamic-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 0: ValueError: Unknown operation
+Hel-dynamic-test-04,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 1: ValueError: Unknown operation
+Hel-dynamic-test-04,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 1: ValueError: Unknown operation
+Hel-dynamic-test-04,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 1: ValueError: Unknown operation
+Hel-dynamic-test-04,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 1: ValueError: Unknown operation
+Hel-dynamic-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 0: ValueError: Unknown operation
+Hel-dynamic-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 0: ValueError: Unknown operation
+Hel-dynamic-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 0: ValueError: Unknown operation
+Hel-dynamic-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 0: ValueError: Unknown operation
+Hel-dynamic-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 0: ValueError: Unknown operation
+Hel-dynamic-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 0: ValueError: Unknown operation
+Hel-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,parse,"JSONDecodeError: Expecting ',' delimiter: line 46 column 4 (char 786)"
+Hel-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,parse,JSONDecodeError: Expecting property name enclosed in double quotes: line 40 column 19 (char 767)
+Hel-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 0: ValueError: Unknown operation
+Hel-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 0: ValueError: Unknown operation
+Hel-dynamic-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,parse,"JSONDecodeError: Expecting ',' delimiter: line 17 column 20 (char 328)"
+Hel-dynamic-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-09,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-09,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Hel-dynamic-test-09,mistralai/Mistral-7B-Instruct-v0.3,2,parse,"JSONDecodeError: Expecting ',' delimiter: line 17 column 20 (char 328)"
+Hel-dynamic-test-09,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-09,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,0,parse,JSONDecodeError: Expecting property name enclosed in double quotes: line 45 column 16 (char 790)
+Hel-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,parse,JSONDecodeError: Expecting property name enclosed in double quotes: line 45 column 16 (char 790)
+Hel-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-01,mistralai/Mistral-7B-Instruct-v0.3,1,parse,JSONDecodeError: Expecting value: line 47 column 16 (char 806)
+Hel-multi_step-test-01,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-01,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-01,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-01,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-02,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-02,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-03,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-03,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-03,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-03,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-03,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-03,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,parse,JSONDecodeError: Expecting property name enclosed in double quotes: line 51 column 19 (char 841)
+Hel-multi_step-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-04,mistralai/Mistral-7B-Instruct-v0.3,1,parse,JSONDecodeError: Expecting value: line 48 column 17 (char 818)
+Hel-multi_step-test-04,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-04,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-04,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-04,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,parse,"JSONDecodeError: Expecting ',' delimiter: line 46 column 19 (char 800)"
+Hel-multi_step-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-06,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 1: ValueError: Unknown operation
+Hel-multi_step-test-06,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 1: ValueError: Unknown operation
+Hel-multi_step-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,parse,JSONDecodeError: Expecting property name enclosed in double quotes: line 50 column 16 (char 830)
+Hel-multi_step-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,parse,JSONDecodeError: Expecting value: line 48 column 17 (char 818)
+Hel-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,parse,"JSONDecodeError: Expecting ',' delimiter: line 18 column 15 (char 319)"
+Hel-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,parse,"JSONDecodeError: Expecting ',' delimiter: line 15 column 30 (char 288)"
+Hel-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,parse,JSONDecodeError: Expecting property name enclosed in double quotes: line 50 column 16 (char 830)
+Hel-multi_step-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-09,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-09,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Hel-multi_step-test-10,mistralai/Mistral-7B-Instruct-v0.3,0,parse,JSONDecodeError: Expecting property name enclosed in double quotes: line 47 column 16 (char 821)
+Hel-multi_step-test-10,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-10,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-10,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Hel-multi_step-test-10,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-buffer-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-01,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-01,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-01,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-01,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-02,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-02,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-03,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-03,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-03,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-03,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-03,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-03,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-04,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 3: ValueError: Unknown operation
+Ter-buffer-test-04,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 3: ValueError: Unknown operation
+Ter-buffer-test-04,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-04,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,parse,JSONDecodeError: Expecting value: line 48 column 21 (char 839)
+Ter-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-06,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-06,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-09,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-09,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-09,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-09,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-10,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-buffer-test-10,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 3: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-aggregation-test-03,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-aggregation-test-03,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-aggregation-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-aggregation-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-aggregation-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-aggregation-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 1: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,parse,"JSONDecodeError: Expecting ',' delimiter: line 15 column 55 (char 312)"
+Ter-routing-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Ter-routing-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,parse,"JSONDecodeError: Expecting ',' delimiter: line 15 column 31 (char 288)"
+Ter-routing-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,parse,"JSONDecodeError: Expecting ',' delimiter: line 15 column 31 (char 288)"
+Ter-routing-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,parse,"JSONDecodeError: Expecting ',' delimiter: line 15 column 31 (char 288)"
+Ter-routing-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,parse,"JSONDecodeError: Expecting ',' delimiter: line 15 column 31 (char 288)"
+Ter-routing-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,parse,"JSONDecodeError: Expecting ',' delimiter: line 15 column 31 (char 288)"
+Ter-routing-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,parse,"JSONDecodeError: Expecting ',' delimiter: line 18 column 14 (char 321)"
+Ter-routing-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-routing-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 1: ValueError: Unknown operation
+Ter-dynamic-test-01,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 1: ValueError: Unknown operation
+Ter-dynamic-test-01,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 1: ValueError: Unknown operation
+Ter-dynamic-test-01,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 1: ValueError: Unknown operation
+Ter-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 1: ValueError: Unknown operation
+Ter-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 1: ValueError: Unknown operation
+Ter-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,parse,"JSONDecodeError: Expecting ',' delimiter: line 16 column 22 (char 299)"
+Ter-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 1: ValueError: Unknown operation
+Ter-dynamic-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 1: ValueError: Unknown operation
+Ter-dynamic-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 1: ValueError: Unknown operation
+Ter-dynamic-test-04,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 1: ValueError: Unknown operation
+Ter-dynamic-test-04,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 1: ValueError: Unknown operation
+Ter-dynamic-test-04,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 1: ValueError: Unknown operation
+Ter-dynamic-test-04,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 0: ValueError: Unknown operation
+Ter-dynamic-test-04,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 0: ValueError: Unknown operation
+Ter-dynamic-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 1: ValueError: Unknown operation
+Ter-dynamic-test-05,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 1: ValueError: Unknown operation
+Ter-dynamic-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 1: ValueError: Unknown operation
+Ter-dynamic-test-05,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 1: ValueError: Unknown operation
+Ter-dynamic-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 1: ValueError: Unknown operation
+Ter-dynamic-test-05,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 1: ValueError: Unknown operation
+Ter-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,raw,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-dynamic-test-06,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,"step 1: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,parse,JSONDecodeError: Unterminated string starting at: line 57 column 13 (char 884)
+Ter-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 0: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 0: ValueError: stop_id not found; use the requested stop ID
+Ter-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 0: ValueError: Unknown operation
+Ter-dynamic-test-07,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 0: ValueError: Unknown operation
+Ter-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 0: ValueError: Unknown operation
+Ter-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 0: ValueError: Unknown operation
+Ter-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,raw,"step 2: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,"step 2: ValueError: Step references must be earlier building-ID-list results, indexed by integers"
+Ter-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,parse,JSONDecodeError: Expecting value: line 17 column 11 (char 289)
+Ter-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,parse,JSONDecodeError: Expecting property name enclosed in double quotes: line 56 column 25 (char 880)
+Ter-dynamic-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-09,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step 1: ValueError: Unknown operation
+Ter-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step 1: ValueError: Unknown operation
+Ter-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step 1: ValueError: Unknown operation
+Ter-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step 1: ValueError: Unknown operation
+Ter-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step 1: ValueError: Unknown operation
+Ter-dynamic-test-10,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step 1: ValueError: Unknown operation
+Ter-multi_step-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,parse,JSONDecodeError: Expecting value: line 17 column 11 (char 311)
+Ter-multi_step-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-multi_step-test-02,mistralai/Mistral-7B-Instruct-v0.3,1,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-multi_step-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,parse,JSONDecodeError: Expecting value: line 17 column 11 (char 311)
+Ter-multi_step-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-multi_step-test-02,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,parse,JSONDecodeError: Expecting value: line 17 column 11 (char 312)
+Ter-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,0,normalized,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,parse,JSONDecodeError: Expecting value: line 17 column 11 (char 312)
+Ter-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,raw,step -1: ValueError: Expected 1–6 steps in a plan object
+Ter-multi_step-test-08,mistralai/Mistral-7B-Instruct-v0.3,2,normalized,step -1: ValueError: Expected 1–6 steps in a plan object

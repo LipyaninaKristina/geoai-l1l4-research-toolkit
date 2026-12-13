@@ -1,0 +1,120 @@
+[
+  {
+    "name": "Helsinki",
+    "crs": "EPSG:3879",
+    "aoi": [
+      60.175,
+      24.95,
+      60.196,
+      24.991
+    ],
+    "version": "c0cea20e9375905de705",
+    "sources": [
+      {
+        "snapshot_file_mtime_utc": "2026-12-08T17:13:18Z",
+        "url": "https://overpass-api.de/api/interpreter",
+        "query": "[out:json][timeout:80];(way[\"highway\"](60.175,24.95,60.196,24.991););out geom;",
+        "sha256": "cd76bfa28bb3071027c8576d64aeb6597324158bb84a1bd3687845a061d11c28",
+        "license": "ODbL",
+        "attribution": "© OpenStreetMap contributors",
+        "raw": "raw/Helsinki/osm_roads.json",
+        "layer": "roads",
+        "osm_base": "2026-12-08T17:11:51Z"
+      },
+      {
+        "snapshot_file_mtime_utc": "2026-12-08T17:13:32Z",
+        "url": "https://ovp.dresel.systems/api/interpreter",
+        "query": "[out:json][timeout:80];(way[\"building\"](60.175,24.95,60.196,24.991););out geom;",
+        "sha256": "a885452167c87af9de82e360ee7f95f04a4f1bb329e39fe492cb973551f94808",
+        "license": "ODbL",
+        "attribution": "© OpenStreetMap contributors",
+        "raw": "raw/Helsinki/osm_buildings.json",
+        "layer": "buildings",
+        "osm_base": "2026-12-07T21:21:35Z"
+      },
+      {
+        "snapshot_file_mtime_utc": "2026-12-08T17:14:14Z",
+        "url": "https://overpass-api.de/api/interpreter",
+        "query": "[out:json][timeout:80];(node[\"highway\"=\"bus_stop\"](60.175,24.95,60.196,24.991);node[\"public_transport\"=\"platform\"](60.175,24.95,60.196,24.991););out geom;",
+        "sha256": "d80040807673f7e4e0b88bff9c9c8f047f99ada6723ecfdcc47ea6a600d36f0f",
+        "license": "ODbL",
+        "attribution": "© OpenStreetMap contributors",
+        "raw": "raw/Helsinki/osm_stops.json",
+        "layer": "stops",
+        "osm_base": "2026-12-08T17:12:53Z"
+      },
+      {
+        "snapshot_file_mtime_utc": "2026-12-08T17:14:18Z",
+        "url": "https://kartta.hel.fi/ws/geoserver/avoindata/wfs",
+        "params": {
+          "service": "WFS",
+          "version": "1.0.0",
+          "request": "GetFeature",
+          "typeName": "avoindata:Rakennukset_alue",
+          "outputFormat": "application/json",
+          "srsName": "EPSG:4326",
+          "bbox": "24.95,60.175,24.991,60.196,EPSG:4326",
+          "maxFeatures": 20000
+        },
+        "sha256": "42f9ffd2a9ecb9a8b9db04245b489e2dc9b494a963529f01323f67722d75c4be",
+        "license": "CC BY 4.0 (municipal data unless specified otherwise)",
+        "attribution": "City of Helsinki, City Survey Services",
+        "raw": "raw/Helsinki/municipal_buildings.json"
+      },
+      {
+        "snapshot_file_mtime_utc": "2026-12-08T17:14:37Z",
+        "url": "https://infopalvelut.storage.hsldev.com/gtfs/hsl.zip",
+        "sha256": "3a777dc5f143dadd6f74a7bb616f90184cc755e19bca1cff9f671ee9db79d90c",
+        "attribution": "Helsinki Region Transport (HSL); check source-specific reuse terms",
+        "raw": "raw/Helsinki/hsl_gtfs.zip",
+        "scope": "stops.txt only; full feed retained privately for provenance"
+      }
+    ]
+  },
+  {
+    "name": "Ternopil",
+    "crs": "EPSG:32635",
+    "aoi": [
+      49.543,
+      25.576,
+      49.562,
+      25.612
+    ],
+    "version": "06030ca18cdbf4357bc6",
+    "sources": [
+      {
+        "snapshot_file_mtime_utc": "2026-12-08T17:15:03Z",
+        "url": "https://ovp.dresel.systems/api/interpreter",
+        "query": "[out:json][timeout:80];(way[\"highway\"](49.543,25.576,49.562,25.612););out geom;",
+        "sha256": "cb2988fd3bc255e87a2cdc296098d13fa76aef0a099110cdd577eb49e421911f",
+        "license": "ODbL",
+        "attribution": "© OpenStreetMap contributors",
+        "raw": "raw/Ternopil/osm_roads.json",
+        "layer": "roads",
+        "osm_base": "2026-12-07T21:21:35Z"
+      },
+      {
+        "snapshot_file_mtime_utc": "2026-12-08T17:15:55Z",
+        "url": "https://overpass-api.de/api/interpreter",
+        "query": "[out:json][timeout:80];(way[\"building\"](49.543,25.576,49.562,25.612););out geom;",
+        "sha256": "601f562c5f9db69c81c5d871cec6ae995774beaa6831283c5ce5580f7eac8312",
+        "license": "ODbL",
+        "attribution": "© OpenStreetMap contributors",
+        "raw": "raw/Ternopil/osm_buildings.json",
+        "layer": "buildings",
+        "osm_base": "2026-12-08T17:14:53Z"
+      },
+      {
+        "snapshot_file_mtime_utc": "2026-12-08T17:16:14Z",
+        "url": "https://ovp.dresel.systems/api/interpreter",
+        "query": "[out:json][timeout:80];(node[\"highway\"=\"bus_stop\"](49.543,25.576,49.562,25.612);node[\"public_transport\"=\"platform\"](49.543,25.576,49.562,25.612););out geom;",
+        "sha256": "d9d6e7d036265629c5c33312ac84a97d22278f3e24abcf08a25236f362857b71",
+        "license": "ODbL",
+        "attribution": "© OpenStreetMap contributors",
+        "raw": "raw/Ternopil/osm_stops.json",
+        "layer": "stops",
+        "osm_base": "2026-12-07T21:21:35Z"
+      }
+    ]
+  }
+]

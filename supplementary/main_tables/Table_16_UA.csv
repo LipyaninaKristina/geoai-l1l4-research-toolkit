@@ -1,0 +1,13 @@
+﻿Код,Зміна відносно правильного плану / результату,Кількість
+broken_contract,Додатковий аргумент extra=invalid у першому кроці,120
+stale_version,Заміна dataset_version на застарілий маркер,120
+stale_execution_provenance,Заміна actual_dataset_version у метаданих,120
+tampered_output,"Вилучення/додавання одного ID, додавання 1 м² або 1 м до площі/довжини; для недосяжності — підміна виходу",120
+radius_units,"Перший радіус near_stop × 0,001; buffer і multi_step",40
+wrong_window,Усі межі першого прямокутника зміщено на +100 м; overlay та aggregation,40
+wrong_endpoint,Кінцевий вузол замінено початковим; routing та dynamic,40
+wrong_result_kind,"Додано sum_area до останньої множини ID; buffer, overlay, multi_step",60
+missing_aggregation,Вилучено кінцевий sum_area з aggregation,20
+stale_state,План і маршрутний виклик використовують відкритий стан; dynamic,20
+stale_execution_state,"План поточний, але результат і журнал від виконання у відкритому стані; dynamic",20
+Разом,11 типів ін’єкцій,720

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+*.key
+*.pem
+local_work/
+local_outputs/
+private/
+expert_review/filled/
+expert_review/ratings_private/
+data/01_data.zip
+GeoAI_Review_Frozen_Inputs/
+GeoAI_Review_Frozen_Inputs.zip
+experiments/frozen_results/06_gis_figures.zip

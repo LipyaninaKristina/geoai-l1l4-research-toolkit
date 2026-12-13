@@ -1,0 +1,29 @@
+﻿file,case,caption_UA
+Figure_S01.png,Hel-overlay-test-01 | Qwen2.5-7B-Instruct | повтор 0,Рисунок S1. Просторова вибірка — Гельсінкі
+Figure_S02.png,Hel-overlay-test-02 | Qwen2.5-3B-Instruct | повтор 0,Рисунок S2. Просторова вибірка — Гельсінкі
+Figure_S03.png,Ter-overlay-test-01 | Qwen2.5-7B-Instruct | повтор 0,Рисунок S3. Просторова вибірка — Тернопіль
+Figure_S04.png,Ter-overlay-test-02 | Qwen2.5-3B-Instruct | повтор 0,Рисунок S4. Просторова вибірка — Тернопіль
+Figure_S05.png,Ter-overlay-test-03 | Qwen2.5-3B-Instruct | повтор 0,Рисунок S5. Просторова вибірка — Тернопіль
+Figure_S06.png,Hel-buffer-test-02 | Qwen2.5-7B-Instruct | повтор 0,Рисунок S6. Буферні зони — Гельсінкі
+Figure_S07.png,Hel-buffer-test-03 | Qwen2.5-3B-Instruct | повтор 0,Рисунок S7. Буферні зони — Гельсінкі
+Figure_S08.png,Ter-buffer-test-01 | Qwen2.5-7B-Instruct | повтор 0,Рисунок S8. Буферні зони — Тернопіль
+Figure_S09.png,Ter-buffer-test-02 | Qwen2.5-3B-Instruct | повтор 0,Рисунок S9. Буферні зони — Тернопіль
+Figure_S10.png,Ter-buffer-test-03 | Qwen2.5-7B-Instruct | повтор 0,Рисунок S10. Буферні зони — Тернопіль
+Figure_S11.png,Hel-multi_step-test-01 | Qwen2.5-7B-Instruct | повтор 0,Рисунок S11. Перетин буферів — Гельсінкі
+Figure_S12.png,Hel-multi_step-test-02 | Qwen2.5-3B-Instruct | повтор 0,Рисунок S12. Перетин буферів — Гельсінкі
+Figure_S13.png,Hel-multi_step-test-09 | Mistral-7B-Instruct-v0.3 | повтор 1,Рисунок S13. Перетин буферів — Гельсінкі
+Figure_S14.png,Ter-multi_step-test-01 | Qwen2.5-7B-Instruct | повтор 0,Рисунок S14. Перетин буферів — Тернопіль
+Figure_S15.png,Ter-multi_step-test-03 | Qwen2.5-3B-Instruct | повтор 0,Рисунок S15. Перетин буферів — Тернопіль
+Figure_S16.png,Hel-routing-test-01 | Qwen2.5-7B-Instruct | повтор 0,Рисунок S16. Статична маршрутизація — Гельсінкі
+Figure_S17.png,Hel-routing-test-02 | Qwen2.5-3B-Instruct | повтор 0,Рисунок S17. Статична маршрутизація — Гельсінкі
+Figure_S18.png,Hel-routing-test-03 | Qwen2.5-7B-Instruct | повтор 0,Рисунок S18. Статична маршрутизація — Гельсінкі
+Figure_S19.png,Ter-routing-test-02 | Qwen2.5-3B-Instruct | повтор 0,Рисунок S19. Статична маршрутизація — Тернопіль
+Figure_S20.png,Ter-routing-test-03 | Mistral-7B-Instruct-v0.3 | повтор 0,Рисунок S20. Статична маршрутизація — Тернопіль
+Figure_S21.png,Hel-dynamic-test-01 | Qwen2.5-7B-Instruct | повтор 0,Рисунок S21. Динамічна маршрутизація — Гельсінкі
+Figure_S22.png,Hel-dynamic-test-02 | Qwen2.5-3B-Instruct | повтор 0,Рисунок S22. Динамічна маршрутизація — Гельсінкі
+Figure_S23.png,Ter-dynamic-test-02 | Qwen2.5-3B-Instruct | повтор 0,Рисунок S23. Динамічна маршрутизація — Тернопіль
+Figure_S24.png,,Рисунок S24. Розподіл 169 включених публікацій за роком і архівною категорією визначення тематичного пріоритету.
+Figure_S25.png,,Рисунок S25. Класи предметної релевантності 169 публікацій: A1 — ГІС-агент; A2 — агентно-орієнтований компонент; A3 — допоміжний GeoAI-метод.
+Figure_S26.png,,"Рисунок S26. Порівняння в межах окремих досліджень результативності: виконання та семантична правильність, планування та наскрізний результат, точність планування та результату [16,62,116]. HAL [117] наведено окремо через різні знаменники."
+Figure_S27.png,,"Рисунок S27. Основний тип еталона у 139 працях із L3-M (корпус n = 169). E5/E6 позначають зовнішній просторовий або фізичний референс, а не автоматично незалежну верифікацію повного робочого процесу."
+Figure_S28.png,,"Рисунок S28. Перекриття механізмів L4 на контрольованих сценаріях, які пройшли L1–L3. Із 40 випадків спільного спрацювання L4.2 і L4.3 у 20 випадках також спрацював L4.4. Розмір областей умовний. Джерело: 10_L4_ablation.zip, check_overlap.csv."

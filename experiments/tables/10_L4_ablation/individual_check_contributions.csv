@@ -1,0 +1,13 @@
+cohort,check,n,triggered,triggered_after_L123,exclusive_after_L123
+initial_no_repair,version,1080,191,29,29
+initial_no_repair,state,1080,68,1,1
+initial_no_repair,closure,1080,0,0,0
+initial_no_repair,replay,1080,0,0,0
+final_fixed_plan,version,1080,106,10,10
+final_fixed_plan,state,1080,53,0,0
+final_fixed_plan,closure,1080,0,0,0
+final_fixed_plan,replay,1080,0,0,0
+controlled,version,860,240,240,240
+controlled,state,860,40,40,0
+controlled,closure,860,40,40,0
+controlled,replay,860,140,20,0

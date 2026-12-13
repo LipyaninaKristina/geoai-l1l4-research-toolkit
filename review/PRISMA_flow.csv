@@ -1,0 +1,14 @@
+﻿indicator,n
+Search hits,1563
+Repeated OpenAlex IDs removed,715
+Unique records,848
+Outside original archived date filter,12
+Screening ledger,836
+Earlier eligible,175
+Reclassified as contextual,6
+Final included,169
+Not included or unresolved,667
+Archived type exclusions,66
+Source-screening exclusions,438
+Other documented non-inclusion or quarantine,153
+Unresolved historical,4

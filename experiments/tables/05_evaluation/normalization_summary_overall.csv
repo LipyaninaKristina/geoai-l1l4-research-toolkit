@@ -1,0 +1,13 @@
+,fraction
+parsed_json,0.9546296296296296
+raw_schema_valid,0.6972222222222222
+normalized_schema_valid,0.6972222222222222
+type_normalized,0.0
+raw_executed,0.5888888888888889
+normalized_executed,0.5888888888888889
+raw_spatial_correct,0.525
+normalized_spatial_correct,0.525
+raw_executed_incorrect,0.06388888888888888
+normalized_executed_incorrect,0.06388888888888888
+normalized_good,0.4898148148148148
+possibly_truncated,0.026851851851851852

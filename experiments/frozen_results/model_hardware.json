@@ -1,0 +1,18 @@
+[
+  {
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "cuda": "13.0",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.3"
+  },
+  {
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.3"
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "base": {
+    "version": "1.0.0-article",
+    "implementation_sha256": "a3267cda0f5f26b2a8428aba3b2021a985b8edb8dfaeb69e0304ebb746dd8ecb",
+    "split": "test",
+    "smoke": false,
+    "models": [
+      "Qwen/Qwen2.5-3B-Instruct",
+      "Qwen/Qwen2.5-7B-Instruct",
+      "mistralai/Mistral-7B-Instruct-v0.3"
+    ],
+    "reps": 3,
+    "max_repair": 1,
+    "seed": 20261208,
+    "max_new_tokens": 384,
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "quantization": "4bit NF4 double quant, fp16 compute, all models",
+    "source_sha256": {
+      "01_data.zip": "fa8a047f728009485b3548cb7c513e70d41b81449fdf8c6620d68326735d1600",
+      "02_benchmark.zip": "212df96efb5f7ecf710a91272205b5eca5d11f1c07f42de0b8c776bd53e24949"
+    },
+    "prompt_sha": "be1ea3cc5c94a1424442769988f333c6238022c68cc25edb9840e8c3e51904ec",
+    "schema_sha": "413e3c4300177e69181fc94c91c5b4d4d2b3218c5d8e18141bd45cb1498ed7cc",
+    "normalizer_sha": "da1c240f028382cf335559d2d83f80a2e103661b3d91b64f314e6ab2d5d0419e",
+    "methods": {
+      "B1": [],
+      "B2": [
+        "L2"
+      ],
+      "B3": [
+        "L2"
+      ],
+      "B4": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "L1234": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ]
+    },
+    "stats": "paired city-family stratified task bootstrap, 3000 draws; primary safe/unsafe accept; conditional risk/coverage reported",
+    "faults": "isolated injected faults; clean equivalent-plan controls; no LLM repair in fault screening"
+  },
+  "model_revisions": {
+    "Qwen/Qwen2.5-3B-Instruct": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "Qwen/Qwen2.5-7B-Instruct": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "mistralai/Mistral-7B-Instruct-v0.3": "c170c708c41dac9275d15a8fff4eca08d52bab71"
+  },
+  "created_utc": "2026-12-08T18:40:13Z",
+  "environment_at_lock": {
+    "date_utc": "2026-12-08T18:40:13Z",
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.3",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.16.0",
+      "huggingface-hub": "0.36.2",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "jsonschema": "4.26.0"
+    },
+    "cuda": "13.0",
+    "gpu": "Tesla T4"
+  },
+  "protocol_id": "017ae5bdd2adfc35bae1918b6ee32b755e8fc046d9818d09f166bf9e44e32d8a"
+}

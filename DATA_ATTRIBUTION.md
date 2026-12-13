@@ -1,0 +1,14 @@
+# Data provenance and rights
+
+The city layers were obtained from public sources and frozen in December 2026. The detailed source URLs, queries, acquisition timestamps, checksums and coordinate systems are in `data/source_provenance.json` and the original archives.
+
+| Source | Attribution / recorded or published terms |
+|---|---|
+| OpenStreetMap | © OpenStreetMap contributors; ODbL 1.0. https://www.openstreetmap.org/copyright and https://opendatacommons.org/licenses/odbl/1-0/ |
+| City of Helsinki | City of Helsinki, City Survey Services; municipal building layer `avoindata:Rakennukset_alue`. Archived metadata records CC BY 4.0 unless otherwise specified. Confirm the exact layer terms before public release. https://kartta.hel.fi/ws/geoserver/avoindata/wfs |
+| Helsinki Region Transport (HSL) | HSL, GTFS stop locations. HSL's open-data page specifies CC BY 4.0 for its public transport data (OSM-based layers have separate terms). https://www.hsl.fi/en/hsl/open-data . The original full feed was retained privately for provenance; only stop positions were used. |
+| OpenAlex | Bibliographic identifiers, search metadata and archived study decisions. https://openalex.org/ . Third-party full texts are not distributed. The historical input archive may include abstracts; confirm their redistribution terms separately. |
+
+Retain attribution on maps, derived datasets and repository documentation. ODbL share-alike requirements for derived databases must be evaluated separately from the software license. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Do not apply a single blanket code license to all data. Review the mixed-source processed snapshots, raw GTFS feed and derived outputs before changing visibility to public.
+
+The full article manuscript, reviewer correspondence, model weights, credentials, filled expert questionnaires and private identifiers of experts are not part of this repository package. Model weights are separately governed by their upstream licenses.

@@ -1,0 +1,181 @@
+﻿case_id,case_UA,case_EN,evidence_EN,evidence_UA
+Hel-buffer-test-05,Гельсінкі · Буферна зона,Helsinki · Buffer,"Return building representative-point IDs at a distance of ≤ 600 m from stop hsl-1121436.
+Reference: 511 buildings Control: 511 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Повернути ID точок будівель на відстані ≤ 600 м від зупинки hsl-1121436.
+Еталон: 511 буд. Контроль: 511 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Hel-buffer-test-08,Гельсінкі · Буферна зона,Helsinki · Buffer,"Return building representative-point IDs at a distance of ≤ 250 m from stop hsl-1100109.
+Reference: 42 buildings Control: 42 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Повернути ID точок будівель на відстані ≤ 250 м від зупинки hsl-1100109.
+Еталон: 42 буд. Контроль: 42 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Hel-buffer-test-09,Гельсінкі · Буферна зона,Helsinki · Buffer,"Return building representative-point IDs at a distance of ≤ 200 m from stop hsl-1112434.
+Reference: 70 buildings Control: 70 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Повернути ID точок будівель на відстані ≤ 200 м від зупинки hsl-1112434.
+Еталон: 70 буд. Контроль: 70 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Hel-overlay-test-03,Гельсінкі · Просторова вибірка,Helsinki · Spatial selection,"Select building representative-point IDs within the rectangle (inclusive boundaries). Coordinates [xmin, ymin, xmax, ymax]: 25498130.15; 6675075.16; 25498380.15; 6675325.16.
+Reference: 16 buildings Control: 16 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Вибрати ID точок будівель у прямокутнику (межі включено). Координати [xmin, ymin, xmax, ymax]: 25498130.15; 6675075.16; 25498380.15; 6675325.16.
+Еталон: 16 буд. Контроль: 16 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Hel-overlay-test-04,Гельсінкі · Просторова вибірка,Helsinki · Spatial selection,"Select building representative-point IDs within the rectangle (inclusive boundaries). Coordinates [xmin, ymin, xmax, ymax]: 25497296.69; 6674952.28; 25497546.69; 6675202.28.
+Reference: 33 buildings Control: 33 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Вибрати ID точок будівель у прямокутнику (межі включено). Координати [xmin, ymin, xmax, ymax]: 25497296.69; 6674952.28; 25497546.69; 6675202.28.
+Еталон: 33 буд. Контроль: 33 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Hel-overlay-test-08,Гельсінкі · Просторова вибірка,Helsinki · Spatial selection,"Select building representative-point IDs within the rectangle (inclusive boundaries). Coordinates [xmin, ymin, xmax, ymax]: 25497767.21; 6675516.55; 25498017.21; 6675766.55.
+Reference: 46 buildings Control: 46 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Вибрати ID точок будівель у прямокутнику (межі включено). Координати [xmin, ymin, xmax, ymax]: 25497767.21; 6675516.55; 25498017.21; 6675766.55.
+Еталон: 46 буд. Контроль: 46 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Hel-aggregation-test-05,Гельсінкі · Агрегація площ,Helsinki · Area aggregation,"Sum full footprint areas of buildings whose representative points lie within the rectangle (inclusive boundaries). Coordinates [xmin, ymin, xmax, ymax]: 25497347.69; 6673972.43; 25497547.69; 6674172.43.
+Reference: 13 049,17 m². Control: 13 049,17 m², 26 buildings 
+Control recalculation agrees: yes","Підсумувати повні площі будівель, точки яких у прямокутнику (межі включено). Координати [xmin, ymin, xmax, ymax]: 25497347.69; 6673972.43; 25497547.69; 6674172.43.
+Еталон: 13 049,17 м². Контроль: 13 049,17 м², 26 буд. 
+Збіг контрольної перевірки: так"
+Hel-aggregation-test-07,Гельсінкі · Агрегація площ,Helsinki · Area aggregation,"Sum full footprint areas of buildings whose representative points lie within the rectangle (inclusive boundaries). Coordinates [xmin, ymin, xmax, ymax]: 25497324.76; 6673895.05; 25497574.76; 6674145.05.
+Reference: 13 195,95 m². Control: 13 195,95 m², 27 buildings 
+Control recalculation agrees: yes","Підсумувати повні площі будівель, точки яких у прямокутнику (межі включено). Координати [xmin, ymin, xmax, ymax]: 25497324.76; 6673895.05; 25497574.76; 6674145.05.
+Еталон: 13 195,95 м². Контроль: 13 195,95 м², 27 буд. 
+Збіг контрольної перевірки: так"
+Hel-aggregation-test-09,Гельсінкі · Агрегація площ,Helsinki · Area aggregation,"Sum full footprint areas of buildings whose representative points lie within the rectangle (inclusive boundaries). Coordinates [xmin, ymin, xmax, ymax]: 25497681.07; 6675568.72; 25497931.07; 6675818.72.
+Reference: 19 144,83 m². Control: 19 144,83 m², 54 buildings 
+Control recalculation agrees: yes","Підсумувати повні площі будівель, точки яких у прямокутнику (межі включено). Координати [xmin, ymin, xmax, ymax]: 25497681.07; 6675568.72; 25497931.07; 6675818.72.
+Еталон: 19 144,83 м². Контроль: 19 144,83 м², 54 буд. 
+Збіг контрольної перевірки: так"
+Hel-multi_step-test-02,Гельсінкі · Перетин буферів,Helsinki · Buffer intersection,"Return building representative-point IDs within both 350 m from hsl-1100131 and 250 m from hsl-1100401.
+Reference: 0 buildings Control: 0 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Повернути ID точок будівель одночасно в межах 350 м від hsl-1100131 та 250 м від hsl-1100401.
+Еталон: 0 буд. Контроль: 0 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Hel-multi_step-test-03,Гельсінкі · Перетин буферів,Helsinki · Buffer intersection,"Return building representative-point IDs within both 450 m from hsl-1113435 and 250 m from hsl-1121124.
+Reference: 105 buildings Control: 105 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Повернути ID точок будівель одночасно в межах 450 м від hsl-1113435 та 250 м від hsl-1121124.
+Еталон: 105 буд. Контроль: 105 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Hel-multi_step-test-06,Гельсінкі · Перетин буферів,Helsinki · Buffer intersection,"Return building representative-point IDs within both 550 m from hsl-1220423 and 250 m from hsl-1111203.
+Reference: 0 buildings Control: 0 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Повернути ID точок будівель одночасно в межах 550 м від hsl-1220423 та 250 м від hsl-1111203.
+Еталон: 0 буд. Контроль: 0 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Hel-routing-test-01,Гельсінкі · Маршрутизація,Helsinki · Routing,"Shortest path by length from 14449694365 to 34507891. Report unreachable if no path exists. Closed edges: none.
+Reference: 1 271,09 m, 84 edges. Control: 1 271,09 m; route is feasible.
+Control recalculation agrees: yes","Найкоротший шлях за довжиною від 14449694365 до 34507891. Якщо шляху немає — повідомити про недосяжність. Закриті ребра: немає.
+Еталон: 1 271,09 м, 84 ребер. Контроль: 1 271,09 м; шлях допустимий.
+Збіг контрольної перевірки: так"
+Hel-routing-test-03,Гельсінкі · Маршрутизація,Helsinki · Routing,"Shortest path by length from 765555376 to 14449694365. Report unreachable if no path exists. Closed edges: none.
+Reference: 1 572,61 m, 195 edges. Control: 1 572,61 m; route is feasible.
+Control recalculation agrees: yes","Найкоротший шлях за довжиною від 765555376 до 14449694365. Якщо шляху немає — повідомити про недосяжність. Закриті ребра: немає.
+Еталон: 1 572,61 м, 195 ребер. Контроль: 1 572,61 м; шлях допустимий.
+Збіг контрольної перевірки: так"
+Hel-routing-test-08,Гельсінкі · Маршрутизація,Helsinki · Routing,"Shortest path by length from 6331356042 to 288997518. Report unreachable if no path exists. Closed edges: none.
+Reference: 726,89 m, 64 edges. Control: 726,89 m; route is feasible.
+Control recalculation agrees: yes","Найкоротший шлях за довжиною від 6331356042 до 288997518. Якщо шляху немає — повідомити про недосяжність. Закриті ребра: немає.
+Еталон: 726,89 м, 64 ребер. Контроль: 726,89 м; шлях допустимий.
+Збіг контрольної перевірки: так"
+Hel-dynamic-test-02,Гельсінкі · Динамічна маршрутизація,Helsinki · Dynamic routing,"Shortest path by length from 955739477 to 10184210988. Report unreachable if no path exists. Closed edges: 12638107596|672367129.
+Reference: 370,07 m, 31 edges. Control: 370,07 m; route is feasible.
+Control recalculation agrees: yes","Найкоротший шлях за довжиною від 955739477 до 10184210988. Якщо шляху немає — повідомити про недосяжність. Закриті ребра: 12638107596|672367129.
+Еталон: 370,07 м, 31 ребер. Контроль: 370,07 м; шлях допустимий.
+Збіг контрольної перевірки: так"
+Hel-dynamic-test-09,Гельсінкі · Динамічна маршрутизація,Helsinki · Dynamic routing,"Shortest path by length from 11271883970 to 404789065. Report unreachable if no path exists. Closed edges: 12670025365|12670025366.
+Reference: 1 585,24 m, 125 edges. Control: 1 585,24 m; route is feasible.
+Control recalculation agrees: yes","Найкоротший шлях за довжиною від 11271883970 до 404789065. Якщо шляху немає — повідомити про недосяжність. Закриті ребра: 12670025365|12670025366.
+Еталон: 1 585,24 м, 125 ребер. Контроль: 1 585,24 м; шлях допустимий.
+Збіг контрольної перевірки: так"
+Hel-dynamic-test-10,Гельсінкі · Динамічна маршрутизація,Helsinki · Dynamic routing,"Shortest path by length from 265741925 to 10061695483. Report unreachable if no path exists. Closed edges: 8831312075|8831312076.
+Reference: 721,05 m, 63 edges. Control: 721,05 m; route is feasible.
+Control recalculation agrees: yes","Найкоротший шлях за довжиною від 265741925 до 10061695483. Якщо шляху немає — повідомити про недосяжність. Закриті ребра: 8831312075|8831312076.
+Еталон: 721,05 м, 63 ребер. Контроль: 721,05 м; шлях допустимий.
+Збіг контрольної перевірки: так"
+Ter-buffer-test-02,Тернопіль · Буферна зона,Ternopil · Buffer,"Return building representative-point IDs at a distance of ≤ 300 m from stop osm-node-12828066035.
+Reference: 392 buildings Control: 392 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Повернути ID точок будівель на відстані ≤ 300 м від зупинки osm-node-12828066035.
+Еталон: 392 буд. Контроль: 392 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Ter-buffer-test-04,Тернопіль · Буферна зона,Ternopil · Buffer,"Return building representative-point IDs at a distance of ≤ 600 m from stop osm-node-3408633363.
+Reference: 1206 buildings Control: 1206 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Повернути ID точок будівель на відстані ≤ 600 м від зупинки osm-node-3408633363.
+Еталон: 1206 буд. Контроль: 1206 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Ter-buffer-test-08,Тернопіль · Буферна зона,Ternopil · Buffer,"Return building representative-point IDs at a distance of ≤ 250 m from stop osm-node-3352894668.
+Reference: 198 buildings Control: 198 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Повернути ID точок будівель на відстані ≤ 250 м від зупинки osm-node-3352894668.
+Еталон: 198 буд. Контроль: 198 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Ter-overlay-test-06,Тернопіль · Просторова вибірка,Ternopil · Spatial selection,"Select building representative-point IDs within the rectangle (inclusive boundaries). Coordinates [xmin, ymin, xmax, ymax]: 398618.52; 5490154.24; 399118.52; 5490654.24.
+Reference: 290 buildings Control: 290 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Вибрати ID точок будівель у прямокутнику (межі включено). Координати [xmin, ymin, xmax, ymax]: 398618.52; 5490154.24; 399118.52; 5490654.24.
+Еталон: 290 буд. Контроль: 290 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Ter-overlay-test-07,Тернопіль · Просторова вибірка,Ternopil · Spatial selection,"Select building representative-point IDs within the rectangle (inclusive boundaries). Coordinates [xmin, ymin, xmax, ymax]: 398735.87; 5489103.72; 399035.87; 5489403.72.
+Reference: 121 buildings Control: 121 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Вибрати ID точок будівель у прямокутнику (межі включено). Координати [xmin, ymin, xmax, ymax]: 398735.87; 5489103.72; 399035.87; 5489403.72.
+Еталон: 121 буд. Контроль: 121 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Ter-overlay-test-08,Тернопіль · Просторова вибірка,Ternopil · Spatial selection,"Select building representative-point IDs within the rectangle (inclusive boundaries). Coordinates [xmin, ymin, xmax, ymax]: 399010.53; 5490152.78; 399210.53; 5490352.78.
+Reference: 66 buildings Control: 66 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Вибрати ID точок будівель у прямокутнику (межі включено). Координати [xmin, ymin, xmax, ymax]: 399010.53; 5490152.78; 399210.53; 5490352.78.
+Еталон: 66 буд. Контроль: 66 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Ter-aggregation-test-01,Тернопіль · Агрегація площ,Ternopil · Area aggregation,"Sum full footprint areas of buildings whose representative points lie within the rectangle (inclusive boundaries). Coordinates [xmin, ymin, xmax, ymax]: 398087.06; 5490587.16; 398587.06; 5491087.16.
+Reference: 42 283,52 m². Control: 42 283,52 m², 193 buildings 
+Control recalculation agrees: yes","Підсумувати повні площі будівель, точки яких у прямокутнику (межі включено). Координати [xmin, ymin, xmax, ymax]: 398087.06; 5490587.16; 398587.06; 5491087.16.
+Еталон: 42 283,52 м². Контроль: 42 283,52 м², 193 буд. 
+Збіг контрольної перевірки: так"
+Ter-aggregation-test-07,Тернопіль · Агрегація площ,Ternopil · Area aggregation,"Sum full footprint areas of buildings whose representative points lie within the rectangle (inclusive boundaries). Coordinates [xmin, ymin, xmax, ymax]: 399022.02; 5490042.15; 399422.02; 5490442.15.
+Reference: 33 729,74 m². Control: 33 729,74 m², 248 buildings 
+Control recalculation agrees: yes","Підсумувати повні площі будівель, точки яких у прямокутнику (межі включено). Координати [xmin, ymin, xmax, ymax]: 399022.02; 5490042.15; 399422.02; 5490442.15.
+Еталон: 33 729,74 м². Контроль: 33 729,74 м², 248 буд. 
+Збіг контрольної перевірки: так"
+Ter-aggregation-test-09,Тернопіль · Агрегація площ,Ternopil · Area aggregation,"Sum full footprint areas of buildings whose representative points lie within the rectangle (inclusive boundaries). Coordinates [xmin, ymin, xmax, ymax]: 398793.2; 5490319.9; 399093.2; 5490619.9.
+Reference: 22 134,59 m². Control: 22 134,59 m², 151 buildings 
+Control recalculation agrees: yes","Підсумувати повні площі будівель, точки яких у прямокутнику (межі включено). Координати [xmin, ymin, xmax, ymax]: 398793.2; 5490319.9; 399093.2; 5490619.9.
+Еталон: 22 134,59 м². Контроль: 22 134,59 м², 151 буд. 
+Збіг контрольної перевірки: так"
+Ter-multi_step-test-05,Тернопіль · Перетин буферів,Ternopil · Buffer intersection,"Return building representative-point IDs within both 550 m from osm-node-1660767761 and 250 m from osm-node-2510575495.
+Reference: 0 buildings Control: 0 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Повернути ID точок будівель одночасно в межах 550 м від osm-node-1660767761 та 250 м від osm-node-2510575495.
+Еталон: 0 буд. Контроль: 0 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Ter-multi_step-test-06,Тернопіль · Перетин буферів,Ternopil · Buffer intersection,"Return building representative-point IDs within both 550 m from osm-node-3461889011 and 250 m from osm-node-3351609879.
+Reference: 0 buildings Control: 0 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Повернути ID точок будівель одночасно в межах 550 м від osm-node-3461889011 та 250 м від osm-node-3351609879.
+Еталон: 0 буд. Контроль: 0 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Ter-multi_step-test-07,Тернопіль · Перетин буферів,Ternopil · Buffer intersection,"Return building representative-point IDs within both 250 m from osm-node-8365211217 and 250 m from osm-node-1660767775.
+Reference: 0 buildings Control: 0 buildings; complete ID sets compared.
+Control recalculation agrees: yes","Повернути ID точок будівель одночасно в межах 250 м від osm-node-8365211217 та 250 м від osm-node-1660767775.
+Еталон: 0 буд. Контроль: 0 буд.; зіставлено повний набір ID.
+Збіг контрольної перевірки: так"
+Ter-routing-test-06,Тернопіль · Маршрутизація,Ternopil · Routing,"Shortest path by length from 1660767775 to 2486394170. Report unreachable if no path exists. Closed edges: none.
+Reference: 1 234,85 m, 93 edges. Control: 1 234,85 m; route is feasible.
+Control recalculation agrees: yes","Найкоротший шлях за довжиною від 1660767775 до 2486394170. Якщо шляху немає — повідомити про недосяжність. Закриті ребра: немає.
+Еталон: 1 234,85 м, 93 ребер. Контроль: 1 234,85 м; шлях допустимий.
+Збіг контрольної перевірки: так"
+Ter-routing-test-07,Тернопіль · Маршрутизація,Ternopil · Routing,"Shortest path by length from 2522042544 to 8942420319. Report unreachable if no path exists. Closed edges: none.
+Reference: 1 502,29 m, 127 edges. Control: 1 502,29 m; route is feasible.
+Control recalculation agrees: yes","Найкоротший шлях за довжиною від 2522042544 до 8942420319. Якщо шляху немає — повідомити про недосяжність. Закриті ребра: немає.
+Еталон: 1 502,29 м, 127 ребер. Контроль: 1 502,29 м; шлях допустимий.
+Збіг контрольної перевірки: так"
+Ter-routing-test-10,Тернопіль · Маршрутизація,Ternopil · Routing,"Shortest path by length from 4004676732 to 1660767775. Report unreachable if no path exists. Closed edges: none.
+Reference: 2 235,02 m, 128 edges. Control: 2 235,02 m; route is feasible.
+Control recalculation agrees: yes","Найкоротший шлях за довжиною від 4004676732 до 1660767775. Якщо шляху немає — повідомити про недосяжність. Закриті ребра: немає.
+Еталон: 2 235,02 м, 128 ребер. Контроль: 2 235,02 м; шлях допустимий.
+Збіг контрольної перевірки: так"
+Ter-dynamic-test-01,Тернопіль · Динамічна маршрутизація,Ternopil · Dynamic routing,"Shortest path by length from 3351609879 to 3350383371. Report unreachable if no path exists. Closed edges: 2487090702|345215546.
+Reference: 2 346,80 m, 135 edges. Control: 2 346,80 m; route is feasible.
+Control recalculation agrees: yes","Найкоротший шлях за довжиною від 3351609879 до 3350383371. Якщо шляху немає — повідомити про недосяжність. Закриті ребра: 2487090702|345215546.
+Еталон: 2 346,80 м, 135 ребер. Контроль: 2 346,80 м; шлях допустимий.
+Збіг контрольної перевірки: так"
+Ter-dynamic-test-06,Тернопіль · Динамічна маршрутизація,Ternopil · Dynamic routing,"Shortest path by length from 3350383403 to 10204018290. Report unreachable if no path exists. Closed edges: 3166277328|3350383403.
+Reference: 118,26 m, 8 edges. Control: 118,26 m; route is feasible.
+Control recalculation agrees: yes","Найкоротший шлях за довжиною від 3350383403 до 10204018290. Якщо шляху немає — повідомити про недосяжність. Закриті ребра: 3166277328|3350383403.
+Еталон: 118,26 м, 8 ребер. Контроль: 118,26 м; шлях допустимий.
+Збіг контрольної перевірки: так"
+Ter-dynamic-test-07,Тернопіль · Динамічна маршрутизація,Ternopil · Dynamic routing,"Shortest path by length from 3749401768 to 3352863529. Report unreachable if no path exists. Closed edges: 2351529713|2799959718.
+Reference: 2 335,43 m, 124 edges. Control: 2 335,43 m; route is feasible.
+Control recalculation agrees: yes","Найкоротший шлях за довжиною від 3749401768 до 3352863529. Якщо шляху немає — повідомити про недосяжність. Закриті ребра: 2351529713|2799959718.
+Еталон: 2 335,43 м, 124 ребер. Контроль: 2 335,43 м; шлях допустимий.
+Збіг контрольної перевірки: так"
