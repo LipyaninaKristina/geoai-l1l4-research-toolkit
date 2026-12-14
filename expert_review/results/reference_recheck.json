@@ -1,0 +1,946 @@
+{
+  "matched": 120,
+  "total": 120,
+  "results": [
+    {
+      "case_id": "Hel-buffer-test-01",
+      "family": "buffer",
+      "match": true,
+      "count": 192,
+      "maximum_selected_distance_m": 399.9347271308214
+    },
+    {
+      "case_id": "Hel-buffer-test-02",
+      "family": "buffer",
+      "match": true,
+      "count": 11,
+      "maximum_selected_distance_m": 146.0301469761604
+    },
+    {
+      "case_id": "Hel-buffer-test-03",
+      "family": "buffer",
+      "match": true,
+      "count": 529,
+      "maximum_selected_distance_m": 598.1471453770619
+    },
+    {
+      "case_id": "Hel-buffer-test-04",
+      "family": "buffer",
+      "match": true,
+      "count": 24,
+      "maximum_selected_distance_m": 297.48560251823494
+    },
+    {
+      "case_id": "Hel-buffer-test-05",
+      "family": "buffer",
+      "match": true,
+      "count": 511,
+      "maximum_selected_distance_m": 597.7100870140067
+    },
+    {
+      "case_id": "Hel-buffer-test-06",
+      "family": "buffer",
+      "match": true,
+      "count": 325,
+      "maximum_selected_distance_m": 498.2153956007236
+    },
+    {
+      "case_id": "Hel-buffer-test-07",
+      "family": "buffer",
+      "match": true,
+      "count": 10,
+      "maximum_selected_distance_m": 143.98479156383863
+    },
+    {
+      "case_id": "Hel-buffer-test-08",
+      "family": "buffer",
+      "match": true,
+      "count": 42,
+      "maximum_selected_distance_m": 249.42292282684554
+    },
+    {
+      "case_id": "Hel-buffer-test-09",
+      "family": "buffer",
+      "match": true,
+      "count": 70,
+      "maximum_selected_distance_m": 199.6720009638744
+    },
+    {
+      "case_id": "Hel-buffer-test-10",
+      "family": "buffer",
+      "match": true,
+      "count": 279,
+      "maximum_selected_distance_m": 399.7944744123173
+    },
+    {
+      "case_id": "Hel-overlay-test-01",
+      "family": "overlay",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 10,
+      "match": true
+    },
+    {
+      "case_id": "Hel-overlay-test-02",
+      "family": "overlay",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 19,
+      "match": true
+    },
+    {
+      "case_id": "Hel-overlay-test-03",
+      "family": "overlay",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 16,
+      "match": true
+    },
+    {
+      "case_id": "Hel-overlay-test-04",
+      "family": "overlay",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 33,
+      "match": true
+    },
+    {
+      "case_id": "Hel-overlay-test-05",
+      "family": "overlay",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 49,
+      "match": true
+    },
+    {
+      "case_id": "Hel-overlay-test-06",
+      "family": "overlay",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 24,
+      "match": true
+    },
+    {
+      "case_id": "Hel-overlay-test-07",
+      "family": "overlay",
+      "width_m": 400.0,
+      "height_m": 400.0,
+      "count": 41,
+      "match": true
+    },
+    {
+      "case_id": "Hel-overlay-test-08",
+      "family": "overlay",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 46,
+      "match": true
+    },
+    {
+      "case_id": "Hel-overlay-test-09",
+      "family": "overlay",
+      "width_m": 300.0,
+      "height_m": 300.0,
+      "count": 13,
+      "match": true
+    },
+    {
+      "case_id": "Hel-overlay-test-10",
+      "family": "overlay",
+      "width_m": 300.0,
+      "height_m": 300.0,
+      "count": 31,
+      "match": true
+    },
+    {
+      "case_id": "Hel-aggregation-test-01",
+      "family": "aggregation",
+      "width_m": 400.0,
+      "height_m": 400.0,
+      "count": 50,
+      "match": true
+    },
+    {
+      "case_id": "Hel-aggregation-test-02",
+      "family": "aggregation",
+      "width_m": 200.0,
+      "height_m": 200.0,
+      "count": 9,
+      "match": true
+    },
+    {
+      "case_id": "Hel-aggregation-test-03",
+      "family": "aggregation",
+      "width_m": 200.0,
+      "height_m": 200.0,
+      "count": 22,
+      "match": true
+    },
+    {
+      "case_id": "Hel-aggregation-test-04",
+      "family": "aggregation",
+      "width_m": 300.0,
+      "height_m": 300.0,
+      "count": 54,
+      "match": true
+    },
+    {
+      "case_id": "Hel-aggregation-test-05",
+      "family": "aggregation",
+      "width_m": 200.0,
+      "height_m": 200.0,
+      "count": 26,
+      "match": true
+    },
+    {
+      "case_id": "Hel-aggregation-test-06",
+      "family": "aggregation",
+      "width_m": 400.0,
+      "height_m": 400.0,
+      "count": 89,
+      "match": true
+    },
+    {
+      "case_id": "Hel-aggregation-test-07",
+      "family": "aggregation",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 27,
+      "match": true
+    },
+    {
+      "case_id": "Hel-aggregation-test-08",
+      "family": "aggregation",
+      "width_m": 500.0,
+      "height_m": 500.0,
+      "count": 189,
+      "match": true
+    },
+    {
+      "case_id": "Hel-aggregation-test-09",
+      "family": "aggregation",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 54,
+      "match": true
+    },
+    {
+      "case_id": "Hel-aggregation-test-10",
+      "family": "aggregation",
+      "width_m": 400.0,
+      "height_m": 400.0,
+      "count": 49,
+      "match": true
+    },
+    {
+      "case_id": "Hel-routing-test-01",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 1271.092640948762
+    },
+    {
+      "case_id": "Hel-routing-test-02",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 699.9679482930995
+    },
+    {
+      "case_id": "Hel-routing-test-03",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 1572.60939587901
+    },
+    {
+      "case_id": "Hel-routing-test-04",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 950.5167725889789
+    },
+    {
+      "case_id": "Hel-routing-test-05",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 754.0499724592042
+    },
+    {
+      "case_id": "Hel-routing-test-06",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 1102.2792767776316
+    },
+    {
+      "case_id": "Hel-routing-test-07",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2702.45209897063
+    },
+    {
+      "case_id": "Hel-routing-test-08",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 726.8940715712278
+    },
+    {
+      "case_id": "Hel-routing-test-09",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 1953.3438789857291
+    },
+    {
+      "case_id": "Hel-routing-test-10",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 1021.7633599904175
+    },
+    {
+      "case_id": "Hel-dynamic-test-01",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 1384.5319559499967,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 1358.1907021320342
+    },
+    {
+      "case_id": "Hel-dynamic-test-02",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 370.065619773644,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 226.42510393225777
+    },
+    {
+      "case_id": "Hel-dynamic-test-03",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 772.1380778258911,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 771.5313963478104
+    },
+    {
+      "case_id": "Hel-dynamic-test-04",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2603.8510597698096,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 2592.504636838034
+    },
+    {
+      "case_id": "Hel-dynamic-test-05",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 1368.6545862560092,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 1254.4245945049518
+    },
+    {
+      "case_id": "Hel-dynamic-test-06",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2073.0611079502733,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 2072.393277780294
+    },
+    {
+      "case_id": "Hel-dynamic-test-07",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2144.7637827479048,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 2144.088591417028
+    },
+    {
+      "case_id": "Hel-dynamic-test-08",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 552.2431733674831,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 540.629139541768
+    },
+    {
+      "case_id": "Hel-dynamic-test-09",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 1585.2387647772143,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 989.3646089722474
+    },
+    {
+      "case_id": "Hel-dynamic-test-10",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 721.0518137748818,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 720.2173276915395
+    },
+    {
+      "case_id": "Hel-multi_step-test-01",
+      "family": "multi_step",
+      "match": true,
+      "count": 18
+    },
+    {
+      "case_id": "Hel-multi_step-test-02",
+      "family": "multi_step",
+      "match": true,
+      "count": 0
+    },
+    {
+      "case_id": "Hel-multi_step-test-03",
+      "family": "multi_step",
+      "match": true,
+      "count": 105
+    },
+    {
+      "case_id": "Hel-multi_step-test-04",
+      "family": "multi_step",
+      "match": true,
+      "count": 57
+    },
+    {
+      "case_id": "Hel-multi_step-test-05",
+      "family": "multi_step",
+      "match": true,
+      "count": 54
+    },
+    {
+      "case_id": "Hel-multi_step-test-06",
+      "family": "multi_step",
+      "match": true,
+      "count": 0
+    },
+    {
+      "case_id": "Hel-multi_step-test-07",
+      "family": "multi_step",
+      "match": true,
+      "count": 0
+    },
+    {
+      "case_id": "Hel-multi_step-test-08",
+      "family": "multi_step",
+      "match": true,
+      "count": 94
+    },
+    {
+      "case_id": "Hel-multi_step-test-09",
+      "family": "multi_step",
+      "match": true,
+      "count": 1
+    },
+    {
+      "case_id": "Hel-multi_step-test-10",
+      "family": "multi_step",
+      "match": true,
+      "count": 0
+    },
+    {
+      "case_id": "Ter-buffer-test-01",
+      "family": "buffer",
+      "match": true,
+      "count": 392,
+      "maximum_selected_distance_m": 399.5735829757585
+    },
+    {
+      "case_id": "Ter-buffer-test-02",
+      "family": "buffer",
+      "match": true,
+      "count": 392,
+      "maximum_selected_distance_m": 298.9320962444768
+    },
+    {
+      "case_id": "Ter-buffer-test-03",
+      "family": "buffer",
+      "match": true,
+      "count": 52,
+      "maximum_selected_distance_m": 98.6448378434751
+    },
+    {
+      "case_id": "Ter-buffer-test-04",
+      "family": "buffer",
+      "match": true,
+      "count": 1206,
+      "maximum_selected_distance_m": 599.7269272001532
+    },
+    {
+      "case_id": "Ter-buffer-test-05",
+      "family": "buffer",
+      "match": true,
+      "count": 811,
+      "maximum_selected_distance_m": 499.3929306371078
+    },
+    {
+      "case_id": "Ter-buffer-test-06",
+      "family": "buffer",
+      "match": true,
+      "count": 212,
+      "maximum_selected_distance_m": 249.22388009336353
+    },
+    {
+      "case_id": "Ter-buffer-test-07",
+      "family": "buffer",
+      "match": true,
+      "count": 986,
+      "maximum_selected_distance_m": 499.77893561515253
+    },
+    {
+      "case_id": "Ter-buffer-test-08",
+      "family": "buffer",
+      "match": true,
+      "count": 198,
+      "maximum_selected_distance_m": 249.6894736889479
+    },
+    {
+      "case_id": "Ter-buffer-test-09",
+      "family": "buffer",
+      "match": true,
+      "count": 157,
+      "maximum_selected_distance_m": 149.4979362067661
+    },
+    {
+      "case_id": "Ter-buffer-test-10",
+      "family": "buffer",
+      "match": true,
+      "count": 57,
+      "maximum_selected_distance_m": 149.95100998453762
+    },
+    {
+      "case_id": "Ter-overlay-test-01",
+      "family": "overlay",
+      "width_m": 500.0,
+      "height_m": 500.0,
+      "count": 271,
+      "match": true
+    },
+    {
+      "case_id": "Ter-overlay-test-02",
+      "family": "overlay",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 92,
+      "match": true
+    },
+    {
+      "case_id": "Ter-overlay-test-03",
+      "family": "overlay",
+      "width_m": 400.0,
+      "height_m": 400.0,
+      "count": 195,
+      "match": true
+    },
+    {
+      "case_id": "Ter-overlay-test-04",
+      "family": "overlay",
+      "width_m": 200.0,
+      "height_m": 200.0,
+      "count": 34,
+      "match": true
+    },
+    {
+      "case_id": "Ter-overlay-test-05",
+      "family": "overlay",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 72,
+      "match": true
+    },
+    {
+      "case_id": "Ter-overlay-test-06",
+      "family": "overlay",
+      "width_m": 500.0,
+      "height_m": 500.0,
+      "count": 290,
+      "match": true
+    },
+    {
+      "case_id": "Ter-overlay-test-07",
+      "family": "overlay",
+      "width_m": 300.0,
+      "height_m": 300.0,
+      "count": 121,
+      "match": true
+    },
+    {
+      "case_id": "Ter-overlay-test-08",
+      "family": "overlay",
+      "width_m": 200.0,
+      "height_m": 200.0,
+      "count": 66,
+      "match": true
+    },
+    {
+      "case_id": "Ter-overlay-test-09",
+      "family": "overlay",
+      "width_m": 200.0,
+      "height_m": 200.0,
+      "count": 86,
+      "match": true
+    },
+    {
+      "case_id": "Ter-overlay-test-10",
+      "family": "overlay",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 165,
+      "match": true
+    },
+    {
+      "case_id": "Ter-aggregation-test-01",
+      "family": "aggregation",
+      "width_m": 500.0,
+      "height_m": 500.0,
+      "count": 193,
+      "match": true
+    },
+    {
+      "case_id": "Ter-aggregation-test-02",
+      "family": "aggregation",
+      "width_m": 500.0,
+      "height_m": 500.0,
+      "count": 28,
+      "match": true
+    },
+    {
+      "case_id": "Ter-aggregation-test-03",
+      "family": "aggregation",
+      "width_m": 500.0,
+      "height_m": 500.0,
+      "count": 429,
+      "match": true
+    },
+    {
+      "case_id": "Ter-aggregation-test-04",
+      "family": "aggregation",
+      "width_m": 300.0,
+      "height_m": 300.0,
+      "count": 95,
+      "match": true
+    },
+    {
+      "case_id": "Ter-aggregation-test-05",
+      "family": "aggregation",
+      "width_m": 500.0,
+      "height_m": 500.0,
+      "count": 259,
+      "match": true
+    },
+    {
+      "case_id": "Ter-aggregation-test-06",
+      "family": "aggregation",
+      "width_m": 250.0,
+      "height_m": 250.0,
+      "count": 97,
+      "match": true
+    },
+    {
+      "case_id": "Ter-aggregation-test-07",
+      "family": "aggregation",
+      "width_m": 400.0,
+      "height_m": 400.0,
+      "count": 248,
+      "match": true
+    },
+    {
+      "case_id": "Ter-aggregation-test-08",
+      "family": "aggregation",
+      "width_m": 200.0,
+      "height_m": 200.0,
+      "count": 54,
+      "match": true
+    },
+    {
+      "case_id": "Ter-aggregation-test-09",
+      "family": "aggregation",
+      "width_m": 300.0,
+      "height_m": 300.0,
+      "count": 151,
+      "match": true
+    },
+    {
+      "case_id": "Ter-aggregation-test-10",
+      "family": "aggregation",
+      "width_m": 400.0,
+      "height_m": 400.0,
+      "count": 142,
+      "match": true
+    },
+    {
+      "case_id": "Ter-routing-test-01",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 939.6954616128168
+    },
+    {
+      "case_id": "Ter-routing-test-02",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 698.8347323570074
+    },
+    {
+      "case_id": "Ter-routing-test-03",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 1412.5476573714889
+    },
+    {
+      "case_id": "Ter-routing-test-04",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 802.3413819693726
+    },
+    {
+      "case_id": "Ter-routing-test-05",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2268.675516502526
+    },
+    {
+      "case_id": "Ter-routing-test-06",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 1234.8481454916312
+    },
+    {
+      "case_id": "Ter-routing-test-07",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 1502.2900929700459
+    },
+    {
+      "case_id": "Ter-routing-test-08",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 201.95583166580278
+    },
+    {
+      "case_id": "Ter-routing-test-09",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 47.45655720699244
+    },
+    {
+      "case_id": "Ter-routing-test-10",
+      "family": "routing",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2235.0239067225984
+    },
+    {
+      "case_id": "Ter-dynamic-test-01",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2346.7974457715827,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 2344.4506540257203
+    },
+    {
+      "case_id": "Ter-dynamic-test-02",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2182.3986624815593,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 2177.589175048335
+    },
+    {
+      "case_id": "Ter-dynamic-test-03",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2391.6873404508547,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 2384.882418110767
+    },
+    {
+      "case_id": "Ter-dynamic-test-04",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 899.6679911525338,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 804.1002398278749
+    },
+    {
+      "case_id": "Ter-dynamic-test-05",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2098.3496868689936,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 2092.112461351848
+    },
+    {
+      "case_id": "Ter-dynamic-test-06",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 118.2604109508387,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 87.75720760307513
+    },
+    {
+      "case_id": "Ter-dynamic-test-07",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2335.4305438864685,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 2313.780512764669
+    },
+    {
+      "case_id": "Ter-dynamic-test-08",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2880.888841622382,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 2874.7783802722156
+    },
+    {
+      "case_id": "Ter-dynamic-test-09",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 2192.534869764084,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 2188.857554635233
+    },
+    {
+      "case_id": "Ter-dynamic-test-10",
+      "family": "dynamic",
+      "match": true,
+      "reachable": true,
+      "path_valid": true,
+      "length_m": 1654.5813750977927,
+      "closed_edge_in_reference": false,
+      "unrestricted_length_m": 1644.8939069763635
+    },
+    {
+      "case_id": "Ter-multi_step-test-01",
+      "family": "multi_step",
+      "match": true,
+      "count": 0
+    },
+    {
+      "case_id": "Ter-multi_step-test-02",
+      "family": "multi_step",
+      "match": true,
+      "count": 251
+    },
+    {
+      "case_id": "Ter-multi_step-test-03",
+      "family": "multi_step",
+      "match": true,
+      "count": 660
+    },
+    {
+      "case_id": "Ter-multi_step-test-04",
+      "family": "multi_step",
+      "match": true,
+      "count": 0
+    },
+    {
+      "case_id": "Ter-multi_step-test-05",
+      "family": "multi_step",
+      "match": true,
+      "count": 0
+    },
+    {
+      "case_id": "Ter-multi_step-test-06",
+      "family": "multi_step",
+      "match": true,
+      "count": 0
+    },
+    {
+      "case_id": "Ter-multi_step-test-07",
+      "family": "multi_step",
+      "match": true,
+      "count": 0
+    },
+    {
+      "case_id": "Ter-multi_step-test-08",
+      "family": "multi_step",
+      "match": true,
+      "count": 0
+    },
+    {
+      "case_id": "Ter-multi_step-test-09",
+      "family": "multi_step",
+      "match": true,
+      "count": 0
+    },
+    {
+      "case_id": "Ter-multi_step-test-10",
+      "family": "multi_step",
+      "match": true,
+      "count": 0
+    }
+  ]
+}

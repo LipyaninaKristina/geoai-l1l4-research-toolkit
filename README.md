@@ -14,7 +14,7 @@ A research reproducibility toolkit for evidence mapping, GIS-agent verification,
 | `data/` | Exact frozen benchmark, source provenance and external archive instructions |
 | `experiments/frozen_results/` | Original checksum-protected archives from stages 00–05, 07, 09 and 10 |
 | `experiments/tables/` | Machine-readable result tables extracted from the frozen archives |
-| `expert_review/` | Blank bilingual English/Ukrainian Word questionnaire: 36 original cases and maps; case register and anonymized CSV rating template |
+| `expert_review/` | Bilingual English/Ukrainian questionnaire, 36 cases and maps, case register, completed review transcriptions, coded ratings and reproducible expert assessment |
 | `supplementary/` | All nine supplementary tables and 27 main numeric/text tables (faithful Ukrainian CSV exports), 28 appendix figures and caption index |
 
 ## Scientific scope
@@ -23,7 +23,7 @@ A research reproducibility toolkit for evidence mapping, GIS-agent verification,
 - Experimental benchmark: 24 DEV and 120 held-out TEST tasks, six task families, Helsinki and Ternopil. Three language models and three repetitions give 1,080 initial TEST runs; five strategies give 5,400 correlated strategy evaluations.
 - Controlled analysis: 720 mutations and 140 clean controls. The full verifier accepts 521 correct/current outputs and no incorrect/stale outputs in the recorded TEST run. These observations do not establish zero risk on unseen tasks.
 - Retrospective CPU analyses: deterministic structured-intent baseline (120/120), 16 L4 configurations on 3,020 fixed records (48,320 correlated evaluations). Neither analysis performs a new language-model call. The direct solver receives an already structured intent, so it is not an equivalent natural-language baseline.
-- Expert assessment: the blank instrument is included; completed individual ratings and agreement statistics are not claimed or distributed here.
+- Expert assessment: 36 stratified TEST cases, three co-author reviewers, 108 coded records; documentary ratings and agreement statistics are reported separately from computational validation. See [expert review](expert_review/README.md).
 
 ## Start without a GPU
 
@@ -46,7 +46,7 @@ See [reproduction instructions](REPRODUCE.md) for the stage-by-stage workflow an
 
 ## Responsible use and release
 
-This package does not include the manuscript, private expert answers, model weights or API credentials. The original data and review input assets are provided separately to the research team. Verify attribution, database licensing, third-party text rights, code ownership and expert consent before making the repository or any Release public. See [data attribution](DATA_ATTRIBUTION.md), [assets](data/ASSETS.md), [licensing](LICENSES.md), [citation](CITATION.md) and [citation metadata](CITATION.cff); see [release checklist](RELEASE_CHECKLIST_UA.md).
+This package does not include the manuscript, original private expert files, model weights or API credentials. The original data and review input assets are provided separately to the research team. Verify attribution, database licensing, third-party text rights, code ownership and expert consent before making the repository or any Release public. See [data attribution](DATA_ATTRIBUTION.md), [assets](data/ASSETS.md), [licensing](LICENSES.md), [citation](CITATION.md) and [citation metadata](CITATION.cff); see [release checklist](RELEASE_CHECKLIST_UA.md).
 
 
 Editable research diagrams, table identifiers, map index and supporting documentation are provided under `supplementary/`.

@@ -1,0 +1,109 @@
+expert_code,case_id,case_number,A,B,C,D,E,comment_ua,comment_en
+E01,Hel-buffer-test-05,1,Y,Y,N,Y,5,"здається, згідно масштабної лінійки радіус кола є близько 500 метрів, а у завданні 600.","Judging by the scale bar, the radius of the circle appears to be about 500 metres, whereas the task specifies 600."
+E01,Hel-buffer-test-08,2,Y,Y,Y,Y,5,,
+E01,Hel-buffer-test-09,3,Y,Y,Y,Y,5,,
+E01,Hel-overlay-test-03,4,Y,Y,Y,Y,5,,
+E01,Hel-overlay-test-04,5,Y,Y,N,Y,5,"згідно координат сторона квадрата 250 метрів, але орієнтуючись на розмір масштабної лінійки розмір квадрата виглядає меншим","According to the coordinates, the square has a side length of 250 metres, but judging by the scale bar, the square appears smaller."
+E01,Hel-overlay-test-08,6,Y,Y,Y,Y,5,,
+E01,Hel-aggregation-test-05,7,Y,Y,Y,Y,5,,
+E01,Hel-aggregation-test-07,8,Y,Y,Y,Y,5,,
+E01,Hel-aggregation-test-09,9,Y,Y,Y,Y,5,,
+E01,Hel-multi_step-test-02,10,Y,Y,Y,Y,5,,
+E01,Hel-multi_step-test-03,11,Y,Y,Y,Y,5,,
+E01,Hel-multi_step-test-06,12,Y,Y,Y,Y,5,,
+E01,Hel-routing-test-01,13,Y,Y,?,Y,5,що означають номери початкової та кінцевої точки ? ( це просто id точок ? ) В запиті варто вказати назви точок (А і В),What do the numbers of the start and end points mean? (Are they simply point IDs?) The request should specify the point labels (A and B).
+E01,Hel-routing-test-03,14,Y,Y,Y,Y,5,,
+E01,Hel-routing-test-08,15,Y,Y,Y,Y,5,,
+E01,Hel-dynamic-test-02,16,Y,Y,Y,Y,5,,
+E01,Hel-dynamic-test-09,17,Y,Y,Y,Y,5,,
+E01,Hel-dynamic-test-10,18,Y,Y,Y,Y,5,,
+E01,Ter-buffer-test-02,19,Y,Y,Y,Y,5,,
+E01,Ter-buffer-test-04,20,Y,Y,Y,Y,5,,
+E01,Ter-buffer-test-08,21,Y,Y,Y,Y,5,,
+E01,Ter-overlay-test-06,22,Y,Y,Y,Y,5,,
+E01,Ter-overlay-test-07,23,Y,Y,Y,Y,5,,
+E01,Ter-overlay-test-08,24,Y,Y,Y,Y,5,,
+E01,Ter-aggregation-test-01,25,Y,Y,Y,Y,5,,
+E01,Ter-aggregation-test-07,26,Y,Y,Y,Y,5,,
+E01,Ter-aggregation-test-09,27,Y,Y,Y,Y,5,,
+E01,Ter-multi_step-test-05,28,Y,Y,Y,Y,5,,
+E01,Ter-multi_step-test-06,29,Y,Y,Y,Y,4,,
+E01,Ter-multi_step-test-07,30,Y,Y,Y,Y,4,,
+E01,Ter-routing-test-06,31,Y,Y,Y,Y,5,,
+E01,Ter-routing-test-07,32,Y,Y,Y,Y,5,,
+E01,Ter-routing-test-10,33,Y,Y,Y,Y,5,,
+E01,Ter-dynamic-test-01,34,N,Y,Y,Y,5,"Виглядає так, що закрите ребро взяте в розрахунок, це допускається?",It looks as though the closed edge is included in the calculation. Is this allowed?
+E01,Ter-dynamic-test-06,35,Y,Y,Y,Y,5,,
+E01,Ter-dynamic-test-07,36,Y,Y,Y,Y,5,,
+E02,Hel-buffer-test-05,1,Y,Y,Y,Y,5,,
+E02,Hel-buffer-test-08,2,Y,Y,Y,Y,5,,
+E02,Hel-buffer-test-09,3,Y,Y,Y,Y,5,,
+E02,Hel-overlay-test-03,4,Y,Y,Y,Y,5,,
+E02,Hel-overlay-test-04,5,Y,Y,Y,Y,5,,
+E02,Hel-overlay-test-08,6,Y,Y,Y,Y,5,,
+E02,Hel-aggregation-test-05,7,Y,Y,Y,Y,5,,
+E02,Hel-aggregation-test-07,8,Y,Y,Y,Y,5,,
+E02,Hel-aggregation-test-09,9,Y,Y,Y,Y,5,,
+E02,Hel-multi_step-test-02,10,Y,Y,Y,Y,5,,
+E02,Hel-multi_step-test-03,11,Y,Y,Y,Y,5,,
+E02,Hel-multi_step-test-06,12,Y,Y,Y,Y,5,,
+E02,Hel-routing-test-01,13,Y,Y,Y,Y,5,,
+E02,Hel-routing-test-03,14,Y,Y,Y,Y,5,,
+E02,Hel-routing-test-08,15,Y,Y,Y,Y,4,Даний тест досить схожий на два попередніх,This test is quite similar to the previous two.
+E02,Hel-dynamic-test-02,16,Y,Y,Y,Y,5,,
+E02,Hel-dynamic-test-09,17,Y,Y,Y,Y,5,,
+E02,Hel-dynamic-test-10,18,Y,Y,Y,Y,5,,
+E02,Ter-buffer-test-02,19,Y,Y,Y,Y,5,,
+E02,Ter-buffer-test-04,20,Y,Y,Y,Y,5,,
+E02,Ter-buffer-test-08,21,Y,Y,Y,Y,5,,
+E02,Ter-overlay-test-06,22,Y,Y,Y,Y,5,,
+E02,Ter-overlay-test-07,23,Y,Y,Y,Y,5,,
+E02,Ter-overlay-test-08,24,Y,Y,Y,Y,5,,
+E02,Ter-aggregation-test-01,25,Y,Y,Y,Y,5,,
+E02,Ter-aggregation-test-07,26,Y,Y,Y,Y,5,,
+E02,Ter-aggregation-test-09,27,Y,Y,Y,Y,5,,
+E02,Ter-multi_step-test-05,28,Y,Y,Y,Y,5,,
+E02,Ter-multi_step-test-06,29,Y,Y,Y,Y,4,Тест досить схожий на попередній,The test is quite similar to the previous one.
+E02,Ter-multi_step-test-07,30,Y,Y,Y,Y,4,Тест досить схожий на попередній,The test is quite similar to the previous one.
+E02,Ter-routing-test-06,31,Y,Y,Y,Y,5,,
+E02,Ter-routing-test-07,32,Y,Y,Y,Y,5,,
+E02,Ter-routing-test-10,33,Y,Y,Y,Y,5,,
+E02,Ter-dynamic-test-01,34,Y,Y,Y,Y,4,чи впливає закрите ребро на обраний маршрут?,Does the closed edge affect the selected route?
+E02,Ter-dynamic-test-06,35,Y,Y,Y,Y,5,,
+E02,Ter-dynamic-test-07,36,Y,Y,Y,Y,5,,
+E03,Hel-buffer-test-05,1,Y,Y,?,NA,4,У щільних групах маркери накладаються. Для звірки 511 об’єктів потрібні координати та ID.,Markers overlap in dense groups. Coordinates and IDs are needed to check the 511 objects.
+E03,Hel-buffer-test-08,2,Y,Y,?,NA,4,Маркери лежать у буфері 250 м. Для підтвердження повноти вибірки потрібні координати та ID.,The markers lie within the 250 m buffer. Coordinates and IDs are needed to confirm the completeness of the selection.
+E03,Hel-buffer-test-09,3,Y,Y,?,NA,4,Частина маркерів близька до межі 200 м. Для звірки належності до буфера й повноти вибірки потрібні координати та ID.,Some markers are close to the 200 m boundary. Coordinates and IDs are needed to check buffer membership and selection completeness.
+E03,Hel-overlay-test-03,4,Y,Y,?,NA,4,У прямокутнику видно 16 зелених точок. Для звірки повного набору потрібні ID.,16 green points are visible in the rectangle. IDs are needed to check the complete set.
+E03,Hel-overlay-test-04,5,Y,Y,?,NA,4,Карта показує розміщення точок у прямокутнику. Повноту переліку з 33 ID за зображенням не перевірити.,The map shows the positions of points inside the rectangle. The completeness of the list of 33 IDs cannot be verified from the image.
+E03,Hel-overlay-test-08,6,Y,Y,?,NA,4,Кілька маркерів торкаються лівої межі. Для звірки включення граничних точок та набору ID потрібні координати.,Several markers touch the left boundary. Coordinates are needed to check the inclusion of boundary points and the set of IDs.
+E03,Hel-aggregation-test-05,7,Y,Y,?,NA,4,"Карта показує точки будівель. Для перевірки суми 13 049,17 м² потрібні повні площі 26 контурів.","The map shows building points. The full areas of 26 footprints are needed to verify the sum of 13,049.17 m²."
+E03,Hel-aggregation-test-07,8,Y,Y,?,NA,4,"Для звірки суми 13 195,95 м² потрібні повні площі 27 відібраних будівель.","The full areas of the 27 selected buildings are needed to check the sum of 13,195.95 m²."
+E03,Hel-aggregation-test-09,9,Y,Y,?,NA,4,"Підсумок 19 144,83 м² наведено для 54 будівель. Повні площі окремих контурів у формі відсутні.","The total of 19,144.83 m² is given for 54 buildings. The form does not provide the full areas of the individual footprints."
+E03,Hel-multi_step-test-02,10,Y,Y,Y,NA,4,Буфери 350 і 250 м не перетинаються. Спільна вибірка порожня.,The 350 m and 250 m buffers do not intersect. The common selection is empty.
+E03,Hel-multi_step-test-03,11,Y,Y,?,NA,4,На карті видно точки у спільній зоні. Повноту переліку зі 105 ID за зображенням не перевірити.,Points are visible in the common area on the map. The completeness of the list of 105 IDs cannot be checked from the image.
+E03,Hel-multi_step-test-06,12,Y,Y,Y,NA,4,Між буферами 550 і 250 м видно проміжок. Спільна вибірка порожня.,A gap is visible between the 550 m and 250 m buffers. The common selection is empty.
+E03,Hel-routing-test-01,13,Y,Y,?,NA,5,Зелена лінія виходить за позначку A. Для звірки початку та мінімальної довжини потрібні ID ребер маршруту й ваги графа.,The green line extends beyond marker A. Route edge IDs and graph weights are needed to check the start and minimum length.
+E03,Hel-routing-test-03,14,Y,Y,?,NA,5,На карті шлях з’єднує A і B. Для перевірки оптимальності потрібні зв’язки та ваги ребер графа.,The path connects A and B on the map. Graph connectivity and edge weights are needed to verify optimality.
+E03,Hel-routing-test-08,15,Y,Y,?,NA,5,Зелена лінія продовжується за точку A. Карта не підтверджує початок еталонного шляху або його оптимальність.,The green line extends beyond point A. The map does not confirm the start of the reference path or its optimality.
+E03,Hel-dynamic-test-02,16,Y,Y,?,Y,5,На карті маршрут оминає червоне ребро біля A. Для перевірки мінімальної довжини потрібні ваги графа.,The route bypasses the red edge near A on the map. Graph weights are needed to verify minimum length.
+E03,Hel-dynamic-test-09,17,Y,Y,?,Y,5,Маршрут на карті проходить ліворуч від червоної ділянки. Оптимальність обходу за зображенням не перевірити.,The route passes to the left of the red segment on the map. The optimality of the detour cannot be verified from the image.
+E03,Hel-dynamic-test-10,18,Y,Y,?,Y,5,"Червона ділянка лежить поруч із зеленим маршрутом, на окремій лінії. Мінімальність довжини 721,05 м потребує ваг графа.","The red segment lies next to the green route, on a separate line. Verifying the minimum length of 721.05 m requires graph weights."
+E03,Ter-buffer-test-02,19,Y,Y,?,NA,4,У щільній частині 300-метрового буфера маркери накладаються. Кількість і повний набір ID за картою не перевірити.,Markers overlap in the dense part of the 300 m buffer. The count and complete set of IDs cannot be verified from the map.
+E03,Ter-buffer-test-04,20,Y,Y,?,NA,4,У буфері 600 м маркери перекриваються. Візуально підтвердити 1206 об’єктів і повний набір ID неможливо.,"Markers overlap within the 600 m buffer. The 1,206 objects and complete set of IDs cannot be confirmed visually."
+E03,Ter-buffer-test-08,21,Y,Y,?,NA,4,Точки зосереджені в буфері 250 м. Для перевірки набору зі 198 об’єктів потрібні координати та ID.,The points are concentrated in the 250 m buffer. Coordinates and IDs are needed to verify the set of 198 objects.
+E03,Ter-overlay-test-06,22,Y,Y,?,NA,4,У прямокутнику 500 × 500 м багато близьких маркерів. Для звірки 290 об’єктів потрібні координати та ID.,Many markers are close together in the 500 × 500 m rectangle. Coordinates and IDs are needed to check the 290 objects.
+E03,Ter-overlay-test-07,23,Y,Y,?,NA,4,Кілька маркерів торкаються межі. Для перевірки належності граничних точок і повноти набору потрібні координати та ID.,Several markers touch the boundary. Coordinates and IDs are needed to verify the membership of boundary points and completeness of the set.
+E03,Ter-overlay-test-08,24,Y,Y,?,NA,4,Частина маркерів лежить біля меж прямокутника. Повноту набору з 66 ID за картою не перевірити.,Some markers lie near the rectangle boundaries. The completeness of the set of 66 IDs cannot be checked from the map.
+E03,Ter-aggregation-test-01,25,Y,Y,?,NA,4,"Для перевірки суми 42 283,52 м² потрібні повні площі 193 контурів.","The full areas of 193 footprints are needed to verify the sum of 42,283.52 m²."
+E03,Ter-aggregation-test-07,26,Y,Y,?,NA,4,"Для підтвердження суми 33 729,74 м² бракує повних площ 248 будівель у вибірці.","The full areas of the 248 buildings in the selection are missing, preventing confirmation of the sum of 33,729.74 m²."
+E03,Ter-aggregation-test-09,27,Y,Y,?,NA,4,"Карта показує представницькі точки. Для звірки суми 22 134,59 м² потрібні повні площі 151 контуру.","The map shows representative points. The full areas of 151 footprints are needed to check the sum of 22,134.59 m²."
+E03,Ter-multi_step-test-05,28,Y,Y,Y,NA,4,Буфери 550 і 250 м розділені. Спільна вибірка порожня.,The 550 m and 250 m buffers are separated. The common selection is empty.
+E03,Ter-multi_step-test-06,29,Y,Y,Y,NA,4,Між межами буферів видно проміжок. Це підтверджує порожню вибірку.,A gap is visible between the buffer boundaries. This confirms the empty selection.
+E03,Ter-multi_step-test-07,30,Y,Y,Y,NA,4,Два буфери по 250 м не перетинаються. Спільна вибірка порожня.,The two 250 m buffers do not intersect. The common selection is empty.
+E03,Ter-routing-test-06,31,Y,Y,?,NA,5,"Лінія з’єднує A і B. Для перевірки мінімальної довжини 1 234,85 м потрібні ваги ребер графа.","The line connects A and B. Graph edge weights are needed to verify the minimum length of 1,234.85 m."
+E03,Ter-routing-test-07,32,Y,Y,?,NA,5,На карті видно шлях між A і B. За геометрією лінії неможливо звірити 127 ребер і довести оптимальність.,A path between A and B is visible on the map. The line geometry cannot be used to check the 127 edges or establish optimality.
+E03,Ter-routing-test-10,33,Y,Y,?,NA,5,Маршрут простежується від A до B. Для перевірки найкоротшого шляху потрібні топологія та ваги графа.,The route can be traced from A to B. The graph topology and weights are needed to verify the shortest path.
+E03,Ter-dynamic-test-01,34,Y,Y,?,N,5,"Контроль вказує, що шлях допустимий. На карті червона ділянка накладається на зелений маршрут. Для звірки потрібні ID та ваги ребер.","The control check indicates that the path is valid. On the map, the red segment overlaps the green route. Edge IDs and weights are needed to check this."
+E03,Ter-dynamic-test-06,35,Y,Y,?,Y,5,"Маршрут виходить із A іншою гілкою, ніж закрите ребро. Оптимальність за картою не перевірити.",The route leaves A along a different branch from the closed edge. Optimality cannot be checked from the map.
+E03,Ter-dynamic-test-07,36,Y,Y,?,Y,5,Червоне ребро лежить поруч із зеленим шляхом без видимого накладання. Оптимальність маршруту за картою не підтверджується.,The red edge lies next to the green path without visible overlap. Route optimality cannot be confirmed from the map.

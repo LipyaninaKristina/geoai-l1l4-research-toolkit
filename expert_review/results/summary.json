@@ -1,0 +1,98 @@
+{
+  "experts": 3,
+  "cases": 36,
+  "records": 108,
+  "raw_fields": 540,
+  "criteria": {
+    "A": {
+      "n": 108,
+      "counts": {
+        "Y": 107,
+        "N": 1
+      },
+      "raw_counts": {
+        "Y": 107,
+        "N": 1
+      },
+      "excluded_by_design": 0,
+      "pairwise_agreement": 0.9814814814814815,
+      "pairs": 108,
+      "alpha": 0.0,
+      "alpha_type": "nominal"
+    },
+    "B": {
+      "n": 108,
+      "counts": {
+        "Y": 108
+      },
+      "raw_counts": {
+        "Y": 108
+      },
+      "excluded_by_design": 0,
+      "pairwise_agreement": 1.0,
+      "pairs": 108,
+      "alpha": null,
+      "alpha_type": "nominal"
+    },
+    "C": {
+      "n": 108,
+      "counts": {
+        "Y": 74,
+        "?": 32,
+        "N": 2
+      },
+      "raw_counts": {
+        "N": 2,
+        "Y": 74,
+        "?": 32
+      },
+      "excluded_by_design": 0,
+      "pairwise_agreement": 0.4074074074074074,
+      "pairs": 108,
+      "alpha": -0.3271317829457363,
+      "alpha_type": "nominal"
+    },
+    "D": {
+      "n": 18,
+      "counts": {
+        "Y": 17,
+        "N": 1
+      },
+      "raw_counts": {
+        "Y": 77,
+        "NA": 30,
+        "N": 1
+      },
+      "excluded_by_design": 90,
+      "pairwise_agreement": 0.8888888888888888,
+      "pairs": 18,
+      "alpha": 0.0,
+      "alpha_type": "nominal"
+    },
+    "E": {
+      "n": 108,
+      "counts": {
+        "5": 78,
+        "4": 30
+      },
+      "raw_counts": {
+        "5": 78,
+        "4": 30
+      },
+      "excluded_by_design": 0,
+      "pairwise_agreement": 0.5555555555555556,
+      "pairs": 108,
+      "alpha": -0.09743589743589753,
+      "alpha_type": "ordinal",
+      "mean": 4.722222222222222,
+      "median": 5.0,
+      "q1": 4.0,
+      "q3": 5.0,
+      "per_expert": {
+        "E01": 4.944444444444445,
+        "E02": 4.888888888888889,
+        "E03": 4.333333333333333
+      }
+    }
+  }
+}

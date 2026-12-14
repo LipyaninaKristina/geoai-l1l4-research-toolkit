@@ -12,7 +12,7 @@ The final original notebook and original core are retained unchanged in scientif
 | 01–05 | `code/experiments/stages/01_data_audit.py` … `05_evaluation.py` + `run_stage.py` | Data audit, benchmark audit, initial plans, strategy verification, scoring/ablation |
 | 06 | `GeoAI_06_GIS_Visualizations.py` | Map cases; CPU |
 | 07 | `GeoAI_07_Error_Analysis.py` | Retrospective error analysis; CPU |
-| 08 | `08_expert_analysis.py` | New packaging helper for anonymized expert CSVs; no ratings supplied |
+| 08 | `08_expert_analysis.py` | Original helper; completed review analysis uses `expert_review/results/analyze_expert_ratings.py` |
 | 09–10 | `GeoAI_09_10_CPU_Analysis.py`, `09_run.py`, `10_run.py` | Deterministic solver and fixed-plan L4 ablation; CPU |
 
 ## Set up frozen archives
@@ -47,4 +47,4 @@ Unpack the separately provided `GeoAI_Review_Frozen_Inputs.zip` into a private l
 
 ## Expert ratings
 
-Use the blank Word instrument. Transcribe completed ratings into copies of `expert_review/blank_ratings.csv`, assigning unique pseudonymous expert codes, then run `python code/experiments/08_expert_analysis.py private/ratings_*.csv`. Do not commit filled forms. A–D: agreement and nominal alpha; `?` retained as an uncertainty category, blank and not-applicable excluded from pairwise agreement. E: descriptive ordinal distribution, median and mean. No completed rating results included. The helper is new and must be reviewed against the actual returned forms and ethics plan.
+The original helper is retained for historical use. For the completed review, run `python expert_review/results/analyze_expert_ratings.py` and `python expert_review/results/check_reference_comments.py data/02_benchmark.zip` (requires NetworkX for the second command). See `expert_review/README.md`. Only six dynamic tasks enter D statistics; raw ratings are unchanged. No language-model calls are needed. Public redistribution of named forms requires expert approval.
