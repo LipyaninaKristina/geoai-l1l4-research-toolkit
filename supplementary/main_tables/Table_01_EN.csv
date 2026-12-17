@@ -1,0 +1,10 @@
+﻿Review,Scale / unit of analysis,Focus and distinction from the present study
+"Ameen and Soilán, 2026 [1]",Multimodal geomatics; bibliometric context of 329 records,Integration of LLMs/VLMs and geodata; not an operational audit of GIS workflows
+"Dorobantu and Badea, 2026 [26]",54 included studies,Spatial reasoning and awareness; not a unified scheme for verifying executed GIS workflows
+"Ku and Suh, 2026 [27]",4 groups of methods,LLMs in GIS modeling for energy applications; domain-specific scenarios rather than general verification
+"Qadah et al., 2025 [2]",17 geoanalysis studies,Architectures and tools; no common spatial metric for all systems
+"Wu et al., 2026 [3]",673 publications,Broad LLM4GIS taxonomy; no operational comparability of correctness metrics
+"Ouma et al., 2026 [28]",33 agricultural agent systems,Autonomy and uncertainty; scope restricted to agricultural applications
+"Essam and Romaniuk, 2026 [18]",20 key studies,5 families of verification mechanisms and 3 oracle types; focus on structured spatial claims
+"Zhang et al., 2026 [29]",295 journal and conference studies; 31 extraction variables,"Discipline-wide analysis of GenAI: uncertainty, geographical grounding, openness, spatial biases and agent architectures. The distinction is the level of operational references and metrics."
+"Li et al., 2025 [30]",Research agenda for autonomous GIS; levels of autonomy,Architectural concept and research challenges; not an operation-level mapping of references and execution evidence

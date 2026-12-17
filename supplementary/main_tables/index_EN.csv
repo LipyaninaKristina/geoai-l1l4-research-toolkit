@@ -1,0 +1,28 @@
+﻿repository_table_id,file_EN,caption_EN,file_UA
+T01,Table_01_EN.csv,Comparison of the eight closest reviews and a research agenda for autonomous GIS,Table_01_UA.csv
+T02,Table_02_EN.csv,OpenAlex search expressions (Q1–Q12) and counts before deduplication,Table_02_UA.csv
+T03,Table_03_EN.csv,Operational definitions and interpretation boundaries of L1–L4,Table_03_UA.csv
+T04,Table_04_EN.csv,Methodological documentation profile by subject-relevance class,Table_04_UA.csv
+T05,Table_05_EN.csv,Documented error classes F by subject-relevance class A,Table_05_UA.csv
+T06,Table_06_EN.csv,"Within-study comparison of execution, result and other GIS-system criteria",Table_06_UA.csv
+T07,Table_07_EN.csv,Granularity and purpose of prominent GIS-code and agent-system benchmarks,Table_07_UA.csv
+T08,Table_08_EN.csv,"Operation-oriented matrix: defect, invariant, verification mechanism, reference and metric",Table_08_UA.csv
+T09,Table_09_EN.csv,"Mapping of analytical requirements, implementation mechanisms and control properties",Table_09_UA.csv
+T10,Table_10_EN.csv,"Typed GIS-engine interface: operations, arguments and outputs",Table_10_UA.csv
+T11,Table_11_EN.csv,Full L1–L4 pseudocode and corresponding prototype functions,Table_11_UA.csv
+T12,Table_12_EN.csv,"Spatial coverage, sources and volume of prepared geodata",Table_12_UA.csv
+T13,Table_13_EN.csv,"Task types, parameters and expected products",Table_13_UA.csv
+T14,Table_14_EN.csv,Frozen model and Hugging Face repository revisions,Table_14_UA.csv
+T15,Table_15_EN.csv,Acceptance and regeneration protocol,Table_15_UA.csv
+T16,Table_16_EN.csv,Controlled defects and injection conditions,Table_16_UA.csv
+T17,Table_17_EN.csv,"Execution, spatial correctness and acceptance for five strategies (n = 1,080 per strategy)",Table_17_UA.csv
+T18,Table_18_EN.csv,Direct algorithmic solution using structured intent and correct acceptances by the full agent method,Table_18_UA.csv
+T19,Table_19_EN.csv,Results by language model and urban area (B1 / B4 / L1–L4),Table_19_UA.csv
+T20,Table_20_EN.csv,Results by GIS task type (n = 180 per type and strategy),Table_20_UA.csv
+T21,Table_21_EN.csv,Full method results by injected-defect type,Table_21_UA.csv
+T22,Table_22_EN.csv,Contribution of individual levels in static ablation,Table_22_UA.csv
+T23,Table_23_EN.csv,Detailed L4 ablation: incorrect or stale acceptances for fixed plans,Table_23_UA.csv
+T24,Table_24_EN.csv,Arguments causing rejection of correct and current results,Table_24_UA.csv
+T25,Table_25_EN.csv,Risk and coverage with 95% empirical cluster confidence intervals,Table_25_UA.csv
+T26,Table_26_EN.csv,Paired differences between the full method and baseline strategies (percentage points),Table_26_UA.csv
+T27,Table_27_EN.csv,Verification mechanisms in the closest studies and the proposed method,Table_27_UA.csv

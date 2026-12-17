@@ -1,0 +1,12 @@
+﻿Failure class,A1 (38),A2 (66),A3 (65),All
+F0 — No established failure class,7 (18.4%),19 (28.8%),45 (69.2%),71
+F1 — Syntax / API,5 (13.2%),16 (24.2%),1 (1.5%),22
+F2 — Execution failure,13 (34.2%),10 (15.2%),0 (0.0%),23
+F3 — Schemas / ontologies,8 (21.1%),9 (13.6%),2 (3.1%),19
+F4 — CRS / units,5 (13.2%),6 (9.1%),2 (3.1%),13
+F5 — Topology / semantics,6 (15.8%),14 (21.2%),13 (20.0%),33
+F6 — Planning / intent,20 (52.6%),18 (27.3%),2 (3.1%),40
+F7 — Factual content,7 (18.4%),20 (30.3%),9 (13.8%),36
+F8 — Attacks / permissions,1 (2.6%),1 (1.5%),0 (0.0%),2
+F9 — Instability,7 (18.4%),6 (9.1%),0 (0.0%),13
+F10 — Input geodata,5 (13.2%),4 (6.1%),7 (10.8%),16

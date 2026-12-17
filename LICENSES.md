@@ -18,7 +18,7 @@ The licensing scheme separates original research software from original research
 
 The original project software is licensed under MIT and original research materials under CC BY 4.0, only to the extent that the project rights holders have authority to grant these licenses. Third-party materials and embedded data are excluded. Retain upstream notices. The licenses do not by themselves authorize public redistribution of the mixed-source data or private records.
 
-Before a public release, review the exact mixed-source benchmark (including embedded road graphs in `data/02_benchmark.zip`), all distributed archives and source records, map attribution, third-party text, and any applicable database-share-alike requirements. The external raw-data archive and historical input archive remain outside public Git history until reviewed. Filled expert questionnaires and individual ratings are not part of the public package.
+Before a public release, review the exact mixed-source benchmark (including embedded road graphs in `data/02_benchmark.zip`), all distributed archives and source records, map attribution, third-party text, and any applicable database-share-alike requirements. The external raw-data archive and historical input archive remain outside public Git history until reviewed. The completed named bilingual expert transcriptions and coded assessment records are included with confirmed consent for dissemination. Original signed forms are not distributed. Consent for dissemination is distinct from the licensing of third-party materials.
 
 ## Official terms
 

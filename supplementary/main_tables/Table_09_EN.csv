@@ -1,0 +1,7 @@
+﻿Requirement and analytical rationale,Implemented mechanism,Control target / experiment
+"R1. Formal contract (F1, F3, F6; V1); low prevalence of L1-M in A1","L1: JSON Schema, exact signatures, types, existence of IDs, step dependencies",Contract violations; naturally occurring type errors and redundant arguments
+R2. Actual execution (F2; V2); L2/L3 gap,"L2: deterministic engine, completion status, localized errors",Executability on shared initial trajectories; B1–B2
+R3. Verification of spatial result content (F4–F6; V4–V5),"L3: output type, ID-set completeness, area sum, path topology and length","Radius, window, endpoint, superfluous or missing aggregation; separate reference"
+R4. Consistency with the required current state (F9–F10; V8),"L4: data version, plan and execution state, closed edges, result replay","Stale version, state and provenance markers; output corruption; B4 and ablation"
+"R5. Recovery and traceability (F2, F6, F9; V3)","Diagnostic feedback, one retry, decision log","Correct and unsafe acceptances; recovery, coverage, additional calls"
+"R6. Separation of verification and evaluation (RQ3–RQ5; E3–E4, E7 types)",Separate reference file; alternative recomputation; documentary expert assessment,"Task-level scores, controlled defects, analysis of reference limitations"

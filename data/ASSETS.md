@@ -1,6 +1,6 @@
 # Frozen input and visualization assets
 
-The exact original archives are distributed alongside this repository, not silently reconstructed. Keep the byte-identical ZIP files; the experimental protocol checks their SHA-256 hashes.
+The exact original archives are maintained separately where not included in the public repository; they are not silently reconstructed. Requests for access may be addressed to the corresponding author (kh.lipianina@wunu.edu.ua), subject to applicable rights and conditions. Keep the byte-identical ZIP files; the experimental protocol checks their SHA-256 hashes.
 
 - `01_data.zip`: original input snapshots, including the full HSL GTFS feed originally retained for private provenance. **Keep this archive private until the redistribution decision and mixed-source database licensing have been approved.** Store it locally as `data/01_data.zip` for exact reproduction. Do not substitute a newly downloaded feed and claim identical reproduction.
 - `02_benchmark.zip`: 144 tasks (24 DEV + 120 TEST), structured intents, processed city snapshots and reference outputs. Included in `data/`; held-out answers are now archived, not inputs to model prompts. Do not use them for further TEST tuning.

@@ -1,0 +1,11 @@
+﻿Source,One measure,Second measure,Conditions / interpretation boundaries
+Bridging Natural Language and GIS [16],34/50 (68%) executions,26/50 (52%) semantically correct,50 GIS tasks; expert task-level reference; not a strict geodetic benchmark
+HAL [124],96.0% successful queries,92.1% SQL logic accuracy,150 hybrid queries; SQL metric only for code-generation tasks; not geometric accuracy
+GeoAgentic-RAG [69],85.3% plan pass,75.3% end-to-end success,Urban geospatial dataset; conditional accuracy of 88.3% uses a different denominator
+GeoFloodAgent [24],212/240 contract-aligned acceptances,16/240 accepted mismatches,240 configuration runs; not complementary categories of accuracy
+SGTAgent [74],LA@500 m 80.47% (GPT-4o),"LA@500 m 70.12% (ReAct, GPT-4o)",One subset of difficult queries; positional measure. E5 reference; its independence requires separate assessment.
+Map Conflation [105],Correctness=0.81; completeness=0.67,F1=0.73,6 zones; manually matched roads; a correspondence reference is not a coordinate-error measure
+Hojati and Feick [23],195/503 (38.8%) valid SQL,195/225 (86.7%) valid among generated queries,Different denominators; 278 abstentions and 30 invalid queries; semantic correctness is assessed separately.
+Wang et al. [113],100% coordinates obtained,Positional error relative to manually checked coordinates,7931 addresses; textual classification and positional error reflect different properties.
+ExpertsRS [123],50% planning accuracy,40% result accuracy,10 multistep queries out of 20; same categorical subset; expert/author reference
+ICDL-Agent [87],10/10 execution; 17/30 tool generation,9/10 correct; 16/30 correct,GPT-5-mini; multistep and dynamic subsets. Radiosonde is a separate reference for the wind product.

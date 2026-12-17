@@ -1,0 +1,31 @@
+﻿City / type,Identifier / model / repetition,Selection category,Map location
+Helsinki / Spatial selection,Hel-overlay-test-01 / Qwen2.5-7B-Instruct / r0,correct and verified,Figure S1 (supplementary)
+Helsinki / Spatial selection,Hel-overlay-test-02 / Qwen2.5-3B-Instruct / r0,rejection after error,Figure S2 (supplementary)
+Helsinki / Spatial selection,Hel-overlay-test-07 / Qwen2.5-3B-Instruct / r2,successful repair,Figure 11
+Ternopil / Spatial selection,Ter-overlay-test-01 / Qwen2.5-7B-Instruct / r0,successful repair,Figure S3 (supplementary)
+Ternopil / Spatial selection,Ter-overlay-test-02 / Qwen2.5-3B-Instruct / r0,correct and verified,Figure S4 (supplementary)
+Ternopil / Spatial selection,Ter-overlay-test-03 / Qwen2.5-3B-Instruct / r0,initial execution failure,Figure S5 (supplementary)
+Helsinki / Buffer selection,Hel-buffer-test-01 / Qwen2.5-7B-Instruct / r2,successful repair,Figure 12
+Helsinki / Buffer selection,Hel-buffer-test-02 / Qwen2.5-7B-Instruct / r0,rejection after error,Figure S6 (supplementary)
+Helsinki / Buffer selection,Hel-buffer-test-03 / Qwen2.5-3B-Instruct / r0,initial execution failure,Figure S7 (supplementary)
+Ternopil / Buffer selection,Ter-buffer-test-01 / Qwen2.5-7B-Instruct / r0,rejection after error,Figure S8 (supplementary)
+Ternopil / Buffer selection,Ter-buffer-test-02 / Qwen2.5-3B-Instruct / r0,initial execution failure,Figure S9 (supplementary)
+Ternopil / Buffer selection,Ter-buffer-test-03 / Qwen2.5-7B-Instruct / r0,rejection after error,Figure S10 (supplementary)
+Helsinki / Buffer intersection,Hel-multi_step-test-01 / Qwen2.5-7B-Instruct / r0,correct and verified,Figure S11 (supplementary)
+Helsinki / Buffer intersection,Hel-multi_step-test-02 / Qwen2.5-3B-Instruct / r0,initial execution failure,Figure S12 (supplementary)
+Helsinki / Buffer intersection,Hel-multi_step-test-09 / Mistral-7B-Instruct-v0.3 / r1,rejection after error,Figure S13 (supplementary)
+Ternopil / Buffer intersection,Ter-multi_step-test-01 / Qwen2.5-7B-Instruct / r0,correct and verified,Figure S14 (supplementary)
+Ternopil / Buffer intersection,Ter-multi_step-test-02 / Mistral-7B-Instruct-v0.3 / r0,rejection after error,Figure 13
+Ternopil / Buffer intersection,Ter-multi_step-test-03 / Qwen2.5-3B-Instruct / r0,initial execution failure,Figure S15 (supplementary)
+Helsinki / Static routing,Hel-routing-test-01 / Qwen2.5-7B-Instruct / r0,correct and verified,Figure S16 (supplementary)
+Helsinki / Static routing,Hel-routing-test-02 / Qwen2.5-3B-Instruct / r0,initial execution failure,Figure S17 (supplementary)
+Helsinki / Static routing,Hel-routing-test-03 / Qwen2.5-7B-Instruct / r0,correct and verified,Figure S18 (supplementary)
+Ternopil / Static routing,Ter-routing-test-01 / Qwen2.5-7B-Instruct / r0,correct and verified,Figure 14
+Ternopil / Static routing,Ter-routing-test-02 / Qwen2.5-3B-Instruct / r0,initial execution failure,Figure S19 (supplementary)
+Ternopil / Static routing,Ter-routing-test-03 / Mistral-7B-Instruct-v0.3 / r0,other scenario,Figure S20 (supplementary)
+Helsinki / Dynamic routing,Hel-dynamic-test-01 / Qwen2.5-7B-Instruct / r0,correct and verified,Figure S21 (supplementary)
+Helsinki / Dynamic routing,Hel-dynamic-test-02 / Qwen2.5-3B-Instruct / r0,initial execution failure,Figure S22 (supplementary)
+Helsinki / Dynamic routing,Hel-dynamic-test-08 / Qwen2.5-7B-Instruct / r0,rejection after error,Figure 15
+Ternopil / Dynamic routing,Ter-dynamic-test-01 / Mistral-7B-Instruct-v0.3 / r1,rejection after error,Figure 16
+Ternopil / Dynamic routing,Ter-dynamic-test-02 / Qwen2.5-3B-Instruct / r0,initial execution failure,Figure S23 (supplementary)
+Ternopil / Dynamic routing,Ter-dynamic-test-04 / Qwen2.5-7B-Instruct / r0,correct and verified,Figure 17

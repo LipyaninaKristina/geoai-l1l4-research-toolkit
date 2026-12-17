@@ -1,0 +1,6 @@
+﻿Strategy,Acceptance condition,Condition and content of a single retry
+B1 — execution,Successful execution,Not applicable
+B2 — retry,Successful execution (L2),After failure; execution-error diagnostics
+B3 — self-review,Successful execution (L2),"Always; general instruction to check semantics, IDs, types, version and state"
+B4 — L1–L3,"Successful execution, no L1–L3 errors",After rejection; relevant check messages
+L1–L4 (L1234),"Successful execution, no L1–L4 errors",After rejection; L1–L4 messages

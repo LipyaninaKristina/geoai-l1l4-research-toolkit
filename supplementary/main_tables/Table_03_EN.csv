@@ -1,0 +1,5 @@
+﻿Level,Evaluation target,Examples of evidence and interpretation boundaries
+L1,Static validity,"M: measured proportion of valid code, schema, API signatures or formal contracts. D: static checking is described. N: evidence is not established. Valid code does not guarantee execution."
+L2,Actual execution of a GIS operation or workflow,"M: actual invocation, execution or duration of a GIS workflow is quantitatively assessed. D: execution is described without such a measure; a plan, valid SQL and LLM response time alone do not qualify as M. N: evidence is not established."
+L3,Result correctness under a defined criterion,"M: measured agreement of a specific result with a reference (answer, coded object, spatial product or geometric property). D: assessment is described without a confirmed numeric metric. N: evidence is not established."
+L4,"Trustworthiness, security, robustness and reproducibility","M: measured robustness, security, repeatability, recovery or verification behavior. D: mechanism described without separate measurement. N: evidence is not established. Accuracy or repeated runs do not establish L4 by themselves."

@@ -15,7 +15,7 @@ A research reproducibility toolkit for evidence mapping, GIS-agent verification,
 | `experiments/frozen_results/` | Original checksum-protected archives from stages 00–05, 07, 09 and 10 |
 | `experiments/tables/` | Machine-readable result tables extracted from the frozen archives |
 | `expert_review/` | Bilingual English/Ukrainian questionnaire, 36 cases and maps, case register, completed review transcriptions, coded ratings and reproducible expert assessment |
-| `supplementary/` | All nine supplementary tables and 27 main numeric/text tables (faithful Ukrainian CSV exports), 28 appendix figures and caption index |
+| `supplementary/` | All nine supplementary tables and 27 main numeric/text tables (English CSV translations and unchanged Ukrainian source CSVs), 28 appendix figures and caption index |
 
 ## Scientific scope
 
@@ -46,7 +46,11 @@ See [reproduction instructions](REPRODUCE.md) for the stage-by-stage workflow an
 
 ## Responsible use and release
 
-This package does not include the manuscript, original private expert files, model weights or API credentials. The original data and review input assets are provided separately to the research team. Verify attribution, database licensing, third-party text rights, code ownership and expert consent before making the repository or any Release public. See [data attribution](DATA_ATTRIBUTION.md), [assets](data/ASSETS.md), [licensing](LICENSES.md), [citation](CITATION.md) and [citation metadata](CITATION.cff); see [release checklist](RELEASE_CHECKLIST_UA.md).
+This package does not include the manuscript, original private expert files, model weights or API credentials. The completed bilingual expert transcriptions and coded ratings are included with confirmed expert consent; original signed forms and reviewer correspondence are not included. The exact raw-data and historical review input archives remain outside the public repository. Requests for access may be directed to the corresponding author (kh.lipianina@wunu.edu.ua), subject to applicable third-party rights and access conditions. Attribution, database licensing, and third-party text rights must be evaluated for each redistributed asset, including the existing mixed-source benchmark. This package is not a declaration of blanket redistribution clearance. See [data attribution](DATA_ATTRIBUTION.md), [assets](data/ASSETS.md), [licensing](LICENSES.md), [citation](CITATION.md) and [citation metadata](CITATION.cff); see [release checklist](RELEASE_CHECKLIST_UA.md).
 
 
 Editable research diagrams, table identifiers, map index and supporting documentation are provided under `supplementary/`.
+
+## Manuscript companion tables
+
+The English companion CSVs preserve the source tables and use the v73 bibliography numbering. See [main table index](supplementary/main_tables/index_EN.csv), [supplementary table index](supplementary/tables/index_EN.csv), and [citation crosswalk](supplementary/citation_crosswalk.csv). The Ukrainian tables and original figures are retained. For archival citation, use the exact commit or a published release tag; the proposed tag is `v1.0.0-article`.

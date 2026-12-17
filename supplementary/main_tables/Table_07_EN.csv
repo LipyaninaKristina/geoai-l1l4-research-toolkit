@@ -1,0 +1,9 @@
+﻿Source,Number,Evaluation target,Unit / reference
+GeoAnalystBench [55],50 GIS workflows,"Plan, workflow suitability; CodeBLEU",Expert reference workflows
+GeoAgentBench [54],57 scenarios; 133 tools,Action execution / VLM evaluation of maps,Dynamic tool sequence
+AutoGEEval [59],"1,325 unit tests; 18 LLMs","Pass@1/3/5, GEE judge",Function / API
+GeoJSEval [60],"2,071 tests; 432 functions",Pass@k for GIS JavaScript,Individual function
+AutoGEEval++ [62],"6,365 tests; 24 LLMs","Unit + 1,199 combinations + 88 thematic",Different workflow levels
+GeoCode-Bench [61],"9,000 tasks; 12 LLMs","Knowledge, code generation and repair",Some tests do not execute GIS operations
+GeoSQL-Eval [73],"14,178 test cases",SQL / semantic agreement / execution,SQL benchmark
+GVSABench [109],851,Visual-spatial abilities of seven MLLMs,Geographic and non-geographic test tasks; accuracy and consistency

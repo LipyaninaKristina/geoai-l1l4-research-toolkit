@@ -1,0 +1,8 @@
+﻿Type / code,Parameter construction,Result,DEV / TEST
+Buffer / buffer,"Random stop; r ∈ {100, 150, 200, 250, 300, 400, 500, 600} m",Building IDs within the radius,4 / 20
+Spatial selection / overlay,"Center: building representative point; half-width 100, 125, 150, 200 or 250 m; bounds to 0.01 m",Building IDs within the rectangle,4 / 20
+Area aggregation / aggregation,Rectangle under the same rule; separate random scenario,"Sum of full areas, m²",4 / 20
+Buffer intersection / multi_step,"Two different stops; independent radii 250, 350, 450 or 550 m",Intersection of ID sets,4 / 20
+Routing / routing,"Two stops, distinct snapped nodes; initial path ≥ 3 nodes","Reachability, path, length, m",4 / 20
+Dynamic routing / dynamic,One random edge of the initial shortest path is closed,Route in the changed state or unreachability,4 / 20
+Total,2 cities × 6 types,12 strata,24 / 120

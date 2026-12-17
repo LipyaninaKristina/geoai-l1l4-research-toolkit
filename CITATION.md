@@ -2,7 +2,7 @@
 
 ## Research toolkit
 
-Please cite the exact version used. The current bibliographic record identifies the repository; a release identifier and persistent DOI will be added after archival publication. Author metadata follows the current six-author research record and is subject to final contributor approval before release.
+Please cite the exact version used. The current bibliographic record identifies the repository; cite the exact commit until a tagged release is published. Author metadata follows the current six-author manuscript. The proposed release tag is `v1.0.0-article`; use it in citations only after publication. A DOI should be added only if actually assigned.
 
 Lipianina-Honcharenko, K.; Yazlyuk, B.; Komar, M.; Osolinskyi, O.; Lukianchenko, I.; Semaniuk, V. *GeoAI L1–L4 Research Toolkit* [Software and research materials]. GitHub, 2026. https://github.com/LipyaninaKristina/geoai-l1l4-research-toolkit.
 

@@ -1,0 +1,6 @@
+﻿Operation,Arguments (schema and semantics),Output type / action
+near_stop,"stop_id: nonempty string; radius_m: number, 0 < r ≤ 100,000 m",ids; selection by distance to a stop
+in_window,"bounds: array [xmin, ymin, xmax, ymax] of 4 numbers; ordered bounds",ids; inclusive rectangular selection
+sum_area,source_step: integer index ≥ 0 of a preceding ids output,area; sum of full areas of selected buildings
+intersection,"left, right: integer indices ≥ 0 of preceding ids outputs",ids; set intersection
+route,"start, end: nonempty node IDs; state_id: nonempty string",route; A* in the specified or open state

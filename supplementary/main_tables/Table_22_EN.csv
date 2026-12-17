@@ -1,0 +1,6 @@
+﻿Configuration,Injections rejected,"Change, pp",Initial LLM runs: correctly accepted,Initial LLM runs: unsafely accepted,Initial LLM runs: rejected good
+Full L1–L4,708/720 (98.33%),0.00,483,0,46
+Without L1,588/720 (81.67%),-16.67,529,0,0
+Without L2,708/720 (98.33%),0.00,483,0,46
+Without L3,520/720 (72.22%),-26.11,483,63,46
+Without L4,428/720 (59.44%),-38.89,483,30,46

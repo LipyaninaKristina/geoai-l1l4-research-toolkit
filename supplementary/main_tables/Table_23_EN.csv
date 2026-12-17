@@ -1,0 +1,8 @@
+﻿L4 configuration,Initial plans (1080),Final plans (1080),Controlled scenarios (860),"Change in initial-run proportion, pp [95% CI]"
+Without L4,30,10,280,2.78 [2.13; 3.52]
+Without L4.1 (version),29,10,240,2.69 [2.04; 3.43]
+Without L4.2 (state),1,0,0,0.09 [0.00; 0.28]
+Without L4.3 (edge closures),0,0,0,0.00 [0.00; 0.00]
+Without L4.4 (replay),0,0,0,0.00 [0.00; 0.00]
+Only L4.1 and L4.2,0,0,0,—
+Full L4,0,0,0,—

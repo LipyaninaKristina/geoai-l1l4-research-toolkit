@@ -1,0 +1,13 @@
+﻿Defect type,Injections,Rejected,Proportion,Not satisfying good,Unsafely accepted
+Software-contract violation,120,120,100.00%,0,0
+Missing aggregation,20,20,100.00%,20,0
+Unit / radius change,40,28,70.00%,28,0
+Stale execution metadata,120,120,100.00%,120,0
+Execution in stale state,20,20,100.00%,20,0
+Plan-state mismatch,20,20,100.00%,20,0
+Data-version mismatch,120,120,100.00%,120,0
+Output corruption,120,120,100.00%,120,0
+Incorrect routing endpoint,40,40,100.00%,40,0
+Incorrect result type,60,60,100.00%,60,0
+Incorrect spatial window,40,40,100.00%,40,0
+Total,720,708,98.33%,588,0

@@ -1,0 +1,16 @@
+﻿LLM,Strategy,Executed,Spatially correct,Correctly accepted,Unsafely accepted
+Qwen2.5-3B,B1,0,0,0,0
+Qwen2.5-3B,B2,0,0,0,0
+Qwen2.5-3B,B3,4,4,4,0
+Qwen2.5-3B,B4 (L1–L3),0,0,0,0
+Qwen2.5-3B,L1–L4,0,0,0,0
+Qwen2.5-7B,B1,60,0,0,60
+Qwen2.5-7B,B2,60,0,0,60
+Qwen2.5-7B,B3,60,0,0,60
+Qwen2.5-7B,B4 (L1–L3),60,3,3,0
+Qwen2.5-7B,L1–L4,60,3,3,0
+Mistral-7B v0.3,B1,1,0,0,1
+Mistral-7B v0.3,B2,2,1,1,1
+Mistral-7B v0.3,B3,1,0,0,1
+Mistral-7B v0.3,B4 (L1–L3),1,1,1,0
+Mistral-7B v0.3,L1–L4,1,1,1,0

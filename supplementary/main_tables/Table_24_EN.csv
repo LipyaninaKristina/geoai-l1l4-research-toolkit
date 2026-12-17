@@ -1,0 +1,7 @@
+﻿Redundant argument,Count,Task type
+closed_edge_ids,34,"Dynamic routing, static routing"
+closed_edges,8,Dynamic routing
+avoid_edges,6,Dynamic routing
+radius_m,2,Area aggregation
+exclude_edges,1,Dynamic routing
+Total,51,

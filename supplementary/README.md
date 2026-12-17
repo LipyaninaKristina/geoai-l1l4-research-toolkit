@@ -7,4 +7,14 @@
 
 ## Stable repository identifiers
 
-`T01`–`T27` refer to the archived main tables; `S1`–`S9` refer to supplementary tables; `F10`–`F17` refer to the transferred main map figures; `S1`–`S28` refer to supplementary figures. Captions, technical settings and case descriptions are in `source_notes_UA.md`. `citation_crosswalk.csv` maps the archived citation numbers to the revised manuscript (two former platform references replaced by a repository citation). Editable diagrams are in `schemes/GeoAI_Schemes_Editable.drawio`. The original statistical visualizations and GIS maps remain in their archived formats.
+`T01`–`T27` refer to the archived main tables; `S1`–`S9` refer to supplementary tables; `F10`–`F17` refer to the transferred main map figures; `S1`–`S28` refer to supplementary figures. Captions, technical settings and case descriptions are in `source_notes_UA.md`. `citation_crosswalk.csv` maps the archived citation numbers to the 202-entry v73 manuscript bibliography (two former platform references replaced by a repository citation). `manuscript_references_v73.csv` lists the current reference records. The original Ukrainian CSVs retain historical citation tokens. Editable diagrams are in `schemes/GeoAI_Schemes_Editable.drawio`. The original statistical visualizations and GIS maps remain in their archived formats.
+
+## English companion tables (v73)
+
+- `main_tables/index_EN.csv`: 27 English tables, T01–T27, with their corresponding Ukrainian filenames.
+- `tables/index_EN.csv`: nine English supplementary tables, S01–S09, with their corresponding Ukrainian filenames.
+- The English files retain the archived values, replace decimal commas with decimal points where appropriate, and use the v73 reference numbering for source citations. The Ukrainian tables and workbook remain unchanged. Table identifiers are repository identifiers, not the main article's printed table numbers.
+- In T04, 19/38 A1 studies have confirmed full text, 18/38 are historically or preliminarily coded, and 1/38 has other/partial source status. The table records evidence-documentation status, not a new independent full-text audit.
+- In T19, the entries separated by slashes correspond to B1 / B4 / full L1–L4. In S03, triplets correspond to spatially correct / correct and current (good) / correctly accepted. In S08, the pairs are labeled in the header.
+- In the experimental tables, `good` denotes a successfully executed, spatially correct result consistent with the required data version and state. Unsafe acceptance is a benchmark classification, not observed real-world harm.
+- Figures and maps have not been redrawn or changed.

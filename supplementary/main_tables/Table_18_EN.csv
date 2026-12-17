@@ -1,0 +1,8 @@
+﻿GIS task type,D0: correct results,L1–L4: correctly accepted
+Buffer selection,20/20 (100.00%),4/180 (2.22%)
+Spatial selection,20/20 (100.00%),147/180 (81.67%)
+Area aggregation,20/20 (100.00%),165/180 (91.67%)
+Buffer intersection,20/20 (100.00%),93/180 (51.67%)
+Static routing,20/20 (100.00%),89/180 (49.44%)
+Dynamic routing,20/20 (100.00%),23/180 (12.78%)
+Overall,120/120 (100%),521/1080 (48.24%)

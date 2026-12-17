@@ -1,0 +1,11 @@
+﻿Characteristic,Helsinki,Ternopil
+"AOI (south, west, north, east; WGS 84)",60.175; 24.950; 60.196; 24.991,49.543; 25.576; 49.562; 25.612
+Metric CRS,EPSG:3879,EPSG:32635
+Buildings: source,"City of Helsinki, WFS Rakennukset_alue","OpenStreetMap, building ways"
+Stops: source,"HSL GTFS, stops.txt","OpenStreetMap, bus_stop / platform"
+Road graph,OpenStreetMap / Overpass,OpenStreetMap / Overpass
+"Buildings, n",1 359,4 272
+"Stops, n",114,75
+"Graph nodes, n",19 906,11 652
+"Graph edges, n",23 026,13 516
+Dataset version,c0cea20e9375905de705,06030ca18cdbf4357bc6

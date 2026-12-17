@@ -1,0 +1,10 @@
+﻿repository_table_id,file_EN,caption_EN,file_UA
+S01,Table_S01_EN.csv,"Coverage, risk, recovery and computational cost",Table_S01_UA.csv
+S02,Table_S02_EN.csv,Complete results by model and urban area,Table_S02_UA.csv
+S03,Table_S03_EN.csv,Full method results by model and task type,Table_S03_UA.csv
+S04,Table_S04_EN.csv,Rejection of controlled mutations and defect-free scenarios,Table_S04_UA.csv
+S05,Table_S05_EN.csv,Register of all 30 cartographic cases,Table_S05_UA.csv
+S06,Table_S06_EN.csv,Initial-plan diagnostics before and after normalization,Table_S06_UA.csv
+S07,Table_S07_EN.csv,Buffer-operation diagnostics by model and strategy,Table_S07_UA.csv
+S08,Table_S08_EN.csv,Full results for 16 L4 mechanism configurations on three datasets,Table_S08_UA.csv
+S09,Table_S09_EN.csv,Paired differences in correct acceptance rates between agent strategies and D0 with equal task weights,Table_S09_UA.csv

@@ -1,0 +1,13 @@
+﻿Code,Modification relative to correct plan / result,Count
+broken_contract,Additional extra=invalid argument in the first step,120
+stale_version,Replace dataset_version with a stale marker,120
+stale_execution_provenance,Replace actual_dataset_version in execution metadata,120
+tampered_output,"Remove/add one ID, add 1 m² or 1 m to area/length; for unreachability, substitute the output",120
+radius_units,First near_stop radius × 0.001; buffer and multi_step,40
+wrong_window,All bounds of the first rectangle shifted by +100 m; overlay and aggregation,40
+wrong_endpoint,Replace destination node with origin node; routing and dynamic,40
+wrong_result_kind,"Append sum_area to the final ID set; buffer, overlay, multi_step",60
+missing_aggregation,Remove final sum_area from aggregation,20
+stale_state,Plan and routing call use the open state; dynamic,20
+stale_execution_state,"Current plan, but result and log originate from execution in the open state; dynamic",20
+Total,11 injection types,720

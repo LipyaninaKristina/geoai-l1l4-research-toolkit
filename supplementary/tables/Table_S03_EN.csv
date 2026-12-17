@@ -1,0 +1,7 @@
+﻿Task type,Qwen2.5-3B,Qwen2.5-7B,Mistral-7B v0.3
+Buffer selection,0 / 0 / 0,3 / 3 / 3,1 / 1 / 1
+Spatial selection,27 / 27 / 27,60 / 60 / 60,60 / 60 / 60
+Area aggregation,60 / 51 / 51,60 / 60 / 60,56 / 56 / 54
+Buffer intersection,0 / 0 / 0,60 / 60 / 60,33 / 33 / 33
+Static routing,1 / 1 / 1,60 / 60 / 60,31 / 31 / 28
+Dynamic routing,2 / 2 / 2,54 / 53 / 21,14 / 14 / 0
